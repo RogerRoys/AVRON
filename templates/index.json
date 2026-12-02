@@ -12,71 +12,31 @@
     "hero": {
       "type": "hero-split",
       "blocks": {
-        "s3": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/avron-home-hero-outdoor-coastal-20261012.webp",
-            "badge": "SOLAR",
-            "heading": "Garden light that runs on sunshine.",
-            "text": "<p>No wiring, no running costs. Charges by day, glows all night.</p>",
-            "btn1_label": "Shop solar",
-            "btn1_link": "shopify://collections/solar-outdoor-lights",
-            "btn2_label": "Outdoor",
-            "btn2_link": "shopify://collections/outdoor-lighting"
-          }
-        },
-        "s2": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/avron-home-hero-indoor-dining-20261012.webp",
-            "badge": "STATEMENT LIGHTING",
-            "heading": "Pieces worth looking up for.",
-            "text": "<p>Chandeliers and pendants in smoked glass, brass and stone.</p>",
-            "btn1_label": "Shop chandeliers",
-            "btn1_link": "shopify://collections/chandeliers",
-            "btn2_label": "Indoor",
-            "btn2_link": "shopify://collections/indoor-lighting"
-          }
-        },
         "s1": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "badge": "NEW SEASON",
-            "heading": "Light, considered for Australian homes.",
-            "text": "<p>An edited collection of lighting and ceiling fans, chosen for form, material and atmosphere.</p>",
-            "btn1_label": "Shop best sellers",
-            "btn1_link": "shopify://collections/best-sellers",
-            "btn2_label": "New arrivals",
-            "btn2_link": "shopify://collections/new-in"
+            "badge": "PENDANT LIGHTS",
+            "heading": "Pendant lighting, chosen with care.",
+            "text": "<p>Glass, metal and woven pendants for dining tables, kitchen islands and entries. Clear sizing on every product.</p>",
+            "btn1_label": "Shop pendant lights",
+            "btn1_link": "/collections/pendant-lights",
+            "btn2_label": "How to size a pendant",
+            "btn2_link": "/pages/lighting-guide"
           }
         }
       },
       "block_order": [
-        "s3",
-        "s2",
         "s1"
       ],
       "settings": {
-        "autoplay": true,
-        "speed": 6,
-        "shade": 55,
-        "side1_image": "shopify://shop_images/avron-indoor-lighting-coastal-globe-20261012.webp",
         "side1_title": "Indoor lighting",
         "side1_text": "Pendants, lamps, sconces",
-        "side1_link": "shopify://collections/indoor-lighting",
-        "side2_image": "shopify://shop_images/avron-outdoor-lighting-garden-path-20261012.webp",
         "side2_title": "Outdoor lighting",
         "side2_text": "Posts, bollards, porch",
-        "side2_link": "shopify://collections/outdoor-lighting",
+        "layout": "full",
+        "autoplay": false,
         "show_mobile_chips": false,
-        "mobile_chips": "Pendants,Lamps,Outdoor,Fans,Décor,Solar",
-        "side1_mlabel": "Indoor",
-        "side2_mlabel": "Outdoor",
-        "mtrust_show": false,
-        "mtrust_stars": false,
-        "mtrust_1": "Verified reviews",
-        "mtrust_2": "Free shipping · Clear returns policy"
+        "mtrust_show": false
       }
     },
     "trust": {
@@ -84,7 +44,6 @@
       "blocks": {
         "a": {
           "type": "item",
-          "disabled": true,
           "settings": {
             "title": "Excellent",
             "text": "Verified reviews",
@@ -95,32 +54,28 @@
           "type": "item",
           "settings": {
             "title": "Tracked delivery",
-            "text": "Updates at every stage",
-            "show_stars": false
+            "text": "Updates at every stage"
           }
         },
         "c": {
           "type": "item",
           "settings": {
             "title": "Clear returns policy",
-            "text": "Explained before you buy",
-            "show_stars": false
+            "text": "Explained before you buy"
           }
         },
         "d": {
           "type": "item",
           "settings": {
             "title": "1-year voluntary warranty",
-            "text": "Alongside your ACL rights",
-            "show_stars": false
+            "text": "Alongside your ACL rights"
           }
         },
         "e": {
           "type": "item",
           "settings": {
             "title": "Secure checkout",
-            "text": "Shop Pay · Apple Pay · PayPal",
-            "show_stars": false
+            "text": "Shop Pay · Apple Pay · PayPal"
           }
         }
       },
@@ -139,71 +94,61 @@
         "c1": {
           "type": "category",
           "settings": {
-            "collection": "pendant-lights",
             "label": "Pendants"
           }
         },
         "c2": {
           "type": "category",
           "settings": {
-            "collection": "chandeliers",
             "label": "Chandeliers"
           }
         },
         "c3": {
           "type": "category",
           "settings": {
-            "collection": "office-lighting",
-            "label": "Office Lighting"
+            "label": "Table lamps"
           }
         },
         "c4": {
           "type": "category",
           "settings": {
-            "collection": "kitchen-lighting",
-            "label": "Kitchen Lighting"
+            "label": "Floor lamps"
           }
         },
         "c5": {
           "type": "category",
           "settings": {
-            "collection": "outdoor-wall-lights",
             "label": "Wall lights"
           }
         },
         "c6": {
           "type": "category",
           "settings": {
-            "collection": "ceiling-lighting",
-            "label": "Ceiling Lighting"
+            "label": "Ceiling fans"
           }
         },
         "c7": {
           "type": "category",
           "settings": {
-            "collection": "pillar-post-lights",
-            "label": "Pillar & Post Light"
+            "label": "Post caps"
           }
         },
         "c8": {
           "type": "category",
           "settings": {
-            "collection": "flush-mount-lights",
-            "label": "Flush Mount Lights"
+            "label": "Bollards"
           }
         },
         "c9": {
           "type": "category",
           "settings": {
-            "collection": "solar-outdoor-lights",
-            "label": "Solar Outdoor Lights"
+            "label": "Solar"
           }
         },
         "c10": {
           "type": "category",
           "settings": {
-            "collection": "garden-path-lights",
-            "label": "Garden & Path Lights"
+            "label": "Décor"
           }
         }
       },
@@ -228,32 +173,26 @@
       "blocks": {
         "t1": {
           "type": "tab",
-          "disabled": true,
           "settings": {
-            "label": "Best sellers",
-            "collection": "best-sellers"
+            "label": "Best sellers"
           }
         },
         "t2": {
           "type": "tab",
-          "disabled": true,
           "settings": {
-            "label": "New in",
-            "collection": "new-in"
+            "label": "New in"
           }
         },
         "t3": {
           "type": "tab",
           "settings": {
-            "label": "Indoor",
-            "collection": "indoor-lighting"
+            "label": "Indoor"
           }
         },
         "t4": {
           "type": "tab",
           "settings": {
-            "label": "Outdoor",
-            "collection": "outdoor-lighting"
+            "label": "Outdoor"
           }
         }
       },
@@ -263,78 +202,7 @@
         "t3",
         "t4"
       ],
-      "settings": {
-        "limit": 5,
-        "columns": 5,
-        "view_all_label": "View all"
-      }
-    },
-    "col_indoor": {
-      "type": "featured-collection",
-      "settings": {
-        "eyebrow": "INDOOR COLLECTION",
-        "heading": "The living room edit",
-        "subheading": "Pendants, lamps and chandeliers chosen to bring visual warmth to living spaces.",
-        "collection": "living-room-lighting",
-        "limit": 8,
-        "button_label": "Shop all indoor",
-        "button_link": "shopify://collections/indoor-lighting",
-        "demo": "indoor"
-      }
-    },
-    "story": {
-      "type": "our-story",
-      "blocks": {
-        "p1": {
-          "type": "point",
-          "settings": {
-            "title": "An edited selection",
-            "text": "Chosen for form, material, proportion and atmosphere."
-          }
-        },
-        "p2": {
-          "type": "point",
-          "settings": {
-            "title": "Clarity in choice",
-            "text": "Dimensions, installation and suitability, explained plainly."
-          }
-        },
-        "p3": {
-          "type": "point",
-          "settings": {
-            "title": "Accountable support",
-            "text": "Honest communication before purchase, during fulfilment and after delivery."
-          }
-        }
-      },
-      "block_order": [
-        "p1",
-        "p2",
-        "p3"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/avron-our-story-square.png",
-        "eyebrow": "OUR STORY",
-        "heading": "Measured light for considered homes.",
-        "text": "<p>Avron makes thoughtfully designed lighting easier to understand, choose and live with. We keep the range edited, show every fitting at believable scale, and explain dimensions, installation and suitability in plain English, with dependable support before and after delivery.</p>",
-        "btn1_label": "Read our story",
-        "btn1_link": "shopify://pages/about-us",
-        "btn2_label": "Visit the lighting guide",
-        "btn2_link": "shopify://pages/lighting-guide"
-      }
-    },
-    "col_outdoor": {
-      "type": "featured-collection",
-      "settings": {
-        "eyebrow": "OUTDOOR COLLECTION",
-        "heading": "Porch & garden",
-        "subheading": "Wall, porch and garden lighting for entrances, pathways and facades.",
-        "collection": "garden-path-lights",
-        "limit": 8,
-        "button_label": "Shop all outdoor",
-        "button_link": "shopify://collections/outdoor-lighting",
-        "demo": "outdoor"
-      }
+      "settings": {}
     },
     "rooms": {
       "type": "room-grid",
@@ -342,33 +210,25 @@
         "r1": {
           "type": "room",
           "settings": {
-            "image": "shopify://shop_images/avron-room-living-portrait.webp",
-            "label": "Living room",
-            "link": "shopify://collections/living-room-lighting"
+            "label": "Living room"
           }
         },
         "r2": {
           "type": "room",
           "settings": {
-            "image": "shopify://shop_images/avron-room-dining-portrait.webp",
-            "label": "Dining",
-            "link": "shopify://collections/dining-room-lighting"
+            "label": "Dining"
           }
         },
         "r3": {
           "type": "room",
           "settings": {
-            "image": "shopify://shop_images/avron-room-kitchen-portrait.webp",
-            "label": "Kitchen",
-            "link": "shopify://collections/kitchen-lighting"
+            "label": "Kitchen"
           }
         },
         "r4": {
           "type": "room",
           "settings": {
-            "image": "shopify://shop_images/avron-room-porch-portrait.webp",
-            "label": "Front porch",
-            "link": "shopify://collections/bathroom-lighting"
+            "label": "Front porch"
           }
         }
       },
@@ -382,84 +242,71 @@
         "heading": "Shop by room"
       }
     },
-    "col_kitchen": {
-      "type": "featured-collection",
-      "settings": {
-        "eyebrow": "KITCHEN COLLECTION",
-        "heading": "Kitchen Lighting",
-        "subheading": "Pendants and linear lights for islands, counters and dining tables.",
-        "collection": "kitchen-lighting",
-        "limit": 8,
-        "button_label": "Shop kitchen lighting",
-        "button_link": "shopify://collections/kitchen-lighting",
-        "demo": "kitchen"
-      }
-    },
     "guide": {
       "type": "materials-guide",
       "blocks": {
         "m1": {
           "type": "material",
           "settings": {
-            "swatch": "#d6c6ac",
             "name": "Travertine",
-            "text": "Natural, veined stone"
+            "text": "Natural, veined stone",
+            "swatch": "#D6C6AC"
           }
         },
         "m2": {
           "type": "material",
           "settings": {
-            "swatch": "#f6f3ec",
             "name": "Opal glass",
-            "text": "Soft, glare-free"
+            "text": "Soft, glare-free",
+            "swatch": "#F6F3EC"
           }
         },
         "m3": {
           "type": "material",
           "settings": {
-            "swatch": "#b89a6e",
             "name": "Rattan",
-            "text": "Hand-woven texture"
+            "text": "Hand-woven texture",
+            "swatch": "#B89A6E"
           }
         },
         "m4": {
           "type": "material",
           "settings": {
-            "swatch": "#2f2e2c",
             "name": "Die-cast aluminium",
-            "text": "Outdoor-grade, IP65"
+            "text": "Outdoor-grade, IP65",
+            "swatch": "#2F2E2C"
           }
         },
         "k1": {
           "type": "kelvin",
           "settings": {
-            "glow": "#ffb25c",
             "label": "2200K",
-            "text": "Bedrooms"
+            "text": "Bedrooms",
+            "glow": "#FFB25C"
           }
         },
         "k2": {
           "type": "kelvin",
           "settings": {
-            "glow": "#ffcf8a",
             "label": "2700K",
-            "text": "Living, dining"
+            "text": "Living, dining",
+            "glow": "#FFCF8A"
           }
         },
         "k3": {
           "type": "kelvin",
           "settings": {
-            "glow": "#ffe2b5",
             "label": "3000K",
-            "text": "Kitchens, porches"
+            "text": "Kitchens, porches",
+            "glow": "#FFE2B5"
           }
         },
         "k4": {
           "type": "kelvin",
           "settings": {
-            "glow": "#eef1f4",
             "label": "4000K",
-            "text": "Bathrooms, office"
+            "text": "Bathrooms, office",
+            "glow": "#EEF1F4"
           }
         }
       },
@@ -473,12 +320,7 @@
         "k3",
         "k4"
       ],
-      "settings": {
-        "heading_left": "Made from materials that last",
-        "heading_right": "Not sure which warmth?",
-        "button_label": "Open the lighting guide",
-        "button_link": "shopify://pages/lighting-guide"
-      }
+      "settings": {}
     },
     "reviews": {
       "type": "reviews",
@@ -487,40 +329,35 @@
           "type": "review",
           "settings": {
             "text": "Looks even better in person. The glow is warm without being yellow.",
-            "author": "Sarah, UK",
-            "rating": 5
+            "author": "Sarah, UK"
           }
         },
         "r2": {
           "type": "review",
           "settings": {
             "text": "Solar post caps are bright enough for the whole driveway.",
-            "author": "Mark, AU",
-            "rating": 5
+            "author": "Mark, AU"
           }
         },
         "r3": {
           "type": "review",
           "settings": {
             "text": "Easy install, tracked the whole way. Perfect over our island.",
-            "author": "Jen, US",
-            "rating": 5
+            "author": "Jen, US"
           }
         },
         "r4": {
           "type": "review",
           "settings": {
             "text": "The porch pendant made our entrance feel brand new.",
-            "author": "Lukas, DE",
-            "rating": 5
+            "author": "Lukas, DE"
           }
         },
         "r5": {
           "type": "review",
           "settings": {
             "text": "Packaging was excellent and the brass finish is lovely.",
-            "author": "Chloe, US",
-            "rating": 5
+            "author": "Chloe, US"
           }
         }
       },
@@ -531,57 +368,34 @@
         "r4",
         "r5"
       ],
-      "disabled": true,
-      "settings": {
-        "demo_images": true,
-        "heading": "What customers say",
-        "subheading": ""
-      }
+      "settings": {}
     },
     "ugc": {
       "type": "ugc-gallery",
       "blocks": {
         "u1": {
           "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-sphere.webp",
-            "link": ""
-          }
+          "settings": {}
         },
         "u2": {
           "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-entrance.webp",
-            "link": ""
-          }
+          "settings": {}
         },
         "u3": {
           "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-pendant.webp",
-            "link": ""
-          }
+          "settings": {}
         },
         "u4": {
           "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-gate.webp",
-            "link": ""
-          }
+          "settings": {}
         },
         "u5": {
           "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-bathroom.webp",
-            "link": ""
-          }
+          "settings": {}
         },
         "u6": {
           "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-study.webp",
-            "link": ""
-          }
+          "settings": {}
         }
       },
       "block_order": [
@@ -592,11 +406,7 @@
         "u5",
         "u6"
       ],
-      "settings": {
-        "heading": "#AvronAtHome",
-        "text": "Tag us on Instagram to be featured",
-        "overlay": "Shop the look"
-      }
+      "settings": {}
     },
     "faq": {
       "type": "faq-support",
@@ -652,16 +462,71 @@
         "f5",
         "f6"
       ],
+      "settings": {}
+    },
+    "col_indoor": {
+      "type": "featured-collection",
       "settings": {
-        "heading": "FAQ",
-        "w_title": "1-year voluntary warranty",
-        "w_text": "Electrical, wiring and LED faults covered. Repair, replace or refund.",
-        "w_link_label": "Warranty details",
-        "w_link": "shopify://pages/1-year-warranty",
-        "t_title": "",
-        "t_text": "",
-        "t_btn": "",
-        "t_link": ""
+        "eyebrow": "INDOOR COLLECTION",
+        "heading": "The living room edit",
+        "subheading": "Pendants, lamps and chandeliers chosen to bring visual warmth to living spaces.",
+        "button_label": "Shop all indoor",
+        "demo": "indoor",
+        "limit": 8
+      }
+    },
+    "story": {
+      "type": "our-story",
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "title": "An edited selection",
+            "text": "Chosen for form, material, proportion and atmosphere."
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "title": "Clarity in choice",
+            "text": "Dimensions, installation and suitability, explained plainly."
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "title": "Accountable support",
+            "text": "Honest communication before purchase, during fulfilment and after delivery."
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "settings": {}
+    },
+    "col_outdoor": {
+      "type": "featured-collection",
+      "settings": {
+        "eyebrow": "OUTDOOR COLLECTION",
+        "heading": "Porch & garden",
+        "subheading": "Wall, porch and garden lighting for entrances, pathways and facades.",
+        "button_label": "Shop all outdoor",
+        "demo": "outdoor",
+        "limit": 8
+      }
+    },
+    "col_kitchen": {
+      "type": "featured-collection",
+      "settings": {
+        "eyebrow": "KITCHEN COLLECTION",
+        "heading": "Kitchen Lighting",
+        "subheading": "Pendants and linear lights for islands, counters and dining tables.",
+        "button_label": "Shop kitchen lighting",
+        "demo": "kitchen",
+        "limit": 8
       }
     }
   },
