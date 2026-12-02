@@ -691,3 +691,7 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
 document.addEventListener('click',function(e){var b=e.target.closest('[data-xfc-chip]');if(!b)return;var sec=b.closest('.xfc');if(!sec)return;var id=b.getAttribute('data-xfc-chip');
 sec.querySelectorAll('[data-xfc-chip]').forEach(function(c){var on=c===b;c.classList.toggle('is-on',on);c.setAttribute('aria-selected',on);});
 sec.querySelectorAll('[data-xfc-panel]').forEach(function(p){var on=p.getAttribute('data-xfc-panel')===id;p.hidden=!on;if(on){p.classList.remove('is-enter');void p.offsetWidth;p.classList.add('is-enter');}});});
+
+/* Filter drawer: mount on <body> so it opens above the sticky header */
+(function(){function mv(){var d=document.getElementById('FilterDrawer');if(d&&d.parentNode!==document.body){var f=d.querySelector('form');document.body.appendChild(d);}}
+if(document.readyState!=='loading')mv();else document.addEventListener('DOMContentLoaded',mv);document.addEventListener('shopify:section:load',mv);})();
