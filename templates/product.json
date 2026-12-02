@@ -463,7 +463,11 @@
         "t_title": "",
         "t_text": "",
         "t_btn": "",
-        "t_link": ""
+        "t_link": "",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 40,
+        "padding_bottom_m": 40
       }
     },
     "ugc_gallery_chLmra": {
