@@ -2475,3 +2475,6 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
 
 /* Materials & guide: warmth card first on mobile */
 @media (max-width:989px){.mg.mg--wfirst{display:flex!important;flex-direction:column}.mg.mg--wfirst .mg__card--dark{order:-1}}
+
+/* Hero 19a2: show body text on mobile too */
+@media (max-width:989px){.hero--full .hero__p{display:block!important;font-size:14px;line-height:1.5;opacity:.92;margin:0}}
