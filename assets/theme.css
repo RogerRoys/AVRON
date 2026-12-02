@@ -2431,3 +2431,23 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
 .xft__rt p:empty{height:10px}
 .xft__rt strong,.xft__rt b{color:#1B1D1A;font-weight:600}
 .xft__rt a{color:#1B1D1A;text-decoration:underline;text-underline-offset:2px}
+
+/* Hero 19a2: full-bleed, one image */
+.hero.hero--full{display:block!important;grid-template-columns:none!important}
+.hero--full .hero__main{height:620px!important;border-radius:12px!important}
+.hero--full .hero__shade{background:linear-gradient(90deg,rgba(20,18,14,.62),rgba(20,18,14,0) 62%)!important}
+.hero--full .hero__copy{left:56px!important;right:auto!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;max-width:500px!important;gap:18px!important;align-items:flex-start!important}
+.hero--full .hero__h{font-size:60px!important;line-height:1.03!important;text-wrap:balance}
+.hero--full .hero__p{display:block!important;font-size:17px;line-height:1.5;opacity:.92}
+.hero--full .hero__copy .badge{display:inline-flex!important}
+.hero--full .hero__btns .btn--ghost-white{display:inline-flex!important}
+@media (max-width:989px){
+  .hero.hero--full{padding:0!important}
+  .hero--full .hero__main{height:560px!important;border-radius:0!important}
+  .hero--full .hero__shade{background:linear-gradient(0deg,rgba(20,18,14,.72),rgba(20,18,14,0) 60%)!important}
+  .hero--full .hero__copy{left:16px!important;right:16px!important;top:auto!important;bottom:22px!important;transform:none!important;gap:12px!important;max-width:none!important;align-items:stretch!important}
+  .hero--full .hero__copy .badge{align-self:flex-start}
+  .hero--full .hero__h{font-size:34px!important;line-height:1.05!important}
+  .hero--full .hero__p,.hero--full .hero__btns .btn--ghost-white{display:none!important}
+  .hero--full .hero__btns .btn--white{flex:1;justify-content:center}
+}
