@@ -149,157 +149,42 @@
       ],
       "settings": {}
     },
-    "cats": {
-      "type": "category-circles",
+    "col_pendant": {
+      "type": "featured-collection",
       "blocks": {
-        "c1": {
-          "type": "category",
-          "settings": {
-            "collection": "pendant-lights",
-            "label": "Pendants"
-          }
-        },
-        "c2": {
-          "type": "category",
-          "settings": {
-            "collection": "chandeliers",
-            "label": "Chandeliers"
-          }
-        },
-        "c3": {
-          "type": "category",
-          "settings": {
-            "collection": "office-lighting",
-            "label": "Office Lighting"
-          }
-        },
-        "c4": {
-          "type": "category",
-          "settings": {
-            "collection": "kitchen-lighting",
-            "label": "Kitchen Lighting"
-          }
-        },
-        "c5": {
-          "type": "category",
-          "settings": {
-            "collection": "outdoor-wall-lights",
-            "label": "Wall lights"
-          }
-        },
-        "c6": {
-          "type": "category",
-          "settings": {
-            "collection": "ceiling-lighting",
-            "label": "Ceiling Lighting"
-          }
-        },
-        "c7": {
-          "type": "category",
-          "settings": {
-            "collection": "pillar-post-lights",
-            "label": "Pillar & Post Light"
-          }
-        },
-        "c8": {
-          "type": "category",
-          "settings": {
-            "collection": "flush-mount-lights",
-            "label": "Flush Mount Lights"
-          }
-        },
-        "c9": {
-          "type": "category",
-          "settings": {
-            "collection": "solar-outdoor-lights",
-            "label": "Solar Outdoor Lights"
-          }
-        },
-        "c10": {
-          "type": "category",
-          "settings": {
-            "collection": "garden-path-lights",
-            "label": "Garden & Path Lights"
-          }
-        }
-      },
-      "block_order": [
-        "c1",
-        "c2",
-        "c3",
-        "c4",
-        "c5",
-        "c6",
-        "c7",
-        "c8",
-        "c9",
-        "c10"
-      ],
-      "settings": {
-        "heading": "Shop by category"
-      },
-      "disabled": true
-    },
-    "tabs": {
-      "type": "product-tabs",
-      "blocks": {
-        "t1": {
-          "type": "tab",
-          "disabled": true,
-          "settings": {
-            "label": "Best sellers",
-            "collection": "best-sellers"
-          }
-        },
-        "t2": {
-          "type": "tab",
-          "disabled": true,
-          "settings": {
-            "label": "New in",
-            "collection": "new-in"
-          }
-        },
-        "t3": {
-          "type": "tab",
+        "f_in": {
+          "type": "filter",
           "settings": {
             "label": "Indoor",
-            "collection": "indoor-lighting"
+            "collection": "pendant-lights",
+            "badge": "Indoor"
           }
         },
-        "t4": {
-          "type": "tab",
+        "f_out": {
+          "type": "filter",
           "settings": {
             "label": "Outdoor",
-            "collection": "outdoor-lighting"
+            "collection": "outdoor-pendant-lights",
+            "badge": "Outdoor · IP44"
           }
         }
       },
       "block_order": [
-        "t1",
-        "t2",
-        "t3",
-        "t4"
+        "f_in",
+        "f_out"
       ],
       "settings": {
-        "limit": 5,
-        "columns": 5,
-        "view_all_label": "View all"
-      },
-      "disabled": true
-    },
-    "col_indoor": {
-      "type": "featured-collection",
-      "settings": {
-        "eyebrow": "INDOOR COLLECTION",
-        "heading": "The living room edit",
-        "subheading": "Pendants, lamps and chandeliers chosen to bring visual warmth to living spaces.",
-        "collection": "living-room-lighting",
+        "eyebrow": "THE COLLECTION",
+        "heading": "Pendant lights",
+        "subheading": "Glass, metal and woven pendants for dining tables, kitchen islands, entries and porches.",
+        "collection": "pendant-lights",
         "limit": 8,
-        "button_label": "Shop all indoor",
-        "button_link": "shopify://collections/indoor-lighting",
-        "demo": "indoor"
-      },
-      "disabled": true
+        "button_label": "View all pendant lights",
+        "button_link": "shopify://collections/pendant-lights",
+        "demo": "kitchen",
+        "all_label": "All",
+        "loc_badges": true
+      }
     },
     "story": {
       "type": "our-story",
@@ -341,81 +226,6 @@
         "btn2_label": "Visit the lighting guide",
         "btn2_link": "shopify://pages/lighting-guide"
       }
-    },
-    "col_outdoor": {
-      "type": "featured-collection",
-      "settings": {
-        "eyebrow": "OUTDOOR COLLECTION",
-        "heading": "Porch & garden",
-        "subheading": "Wall, porch and garden lighting for entrances, pathways and facades.",
-        "collection": "garden-path-lights",
-        "limit": 8,
-        "button_label": "Shop all outdoor",
-        "button_link": "shopify://collections/outdoor-lighting",
-        "demo": "outdoor"
-      },
-      "disabled": true
-    },
-    "rooms": {
-      "type": "room-grid",
-      "blocks": {
-        "r1": {
-          "type": "room",
-          "settings": {
-            "image": "shopify://shop_images/avron-room-living-portrait.webp",
-            "label": "Living room",
-            "link": "shopify://collections/living-room-lighting"
-          }
-        },
-        "r2": {
-          "type": "room",
-          "settings": {
-            "image": "shopify://shop_images/avron-room-dining-portrait.webp",
-            "label": "Dining",
-            "link": "shopify://collections/dining-room-lighting"
-          }
-        },
-        "r3": {
-          "type": "room",
-          "settings": {
-            "image": "shopify://shop_images/avron-room-kitchen-portrait.webp",
-            "label": "Kitchen",
-            "link": "shopify://collections/kitchen-lighting"
-          }
-        },
-        "r4": {
-          "type": "room",
-          "settings": {
-            "image": "shopify://shop_images/avron-room-porch-portrait.webp",
-            "label": "Front porch",
-            "link": "shopify://collections/bathroom-lighting"
-          }
-        }
-      },
-      "block_order": [
-        "r1",
-        "r2",
-        "r3",
-        "r4"
-      ],
-      "settings": {
-        "heading": "Shop by room"
-      },
-      "disabled": true
-    },
-    "col_kitchen": {
-      "type": "featured-collection",
-      "settings": {
-        "eyebrow": "KITCHEN COLLECTION",
-        "heading": "Kitchen Lighting",
-        "subheading": "Pendants and linear lights for islands, counters and dining tables.",
-        "collection": "kitchen-lighting",
-        "limit": 8,
-        "button_label": "Shop kitchen lighting",
-        "button_link": "shopify://collections/kitchen-lighting",
-        "demo": "kitchen"
-      },
-      "disabled": true
     },
     "guide": {
       "type": "materials-guide",
@@ -500,64 +310,6 @@
         "heading_right": "Not sure which warmth?",
         "button_label": "Open the lighting guide",
         "button_link": "shopify://pages/lighting-guide"
-      }
-    },
-    "reviews": {
-      "type": "reviews",
-      "blocks": {
-        "r1": {
-          "type": "review",
-          "settings": {
-            "text": "Looks even better in person. The glow is warm without being yellow.",
-            "author": "Sarah, UK",
-            "rating": 5
-          }
-        },
-        "r2": {
-          "type": "review",
-          "settings": {
-            "text": "Solar post caps are bright enough for the whole driveway.",
-            "author": "Mark, AU",
-            "rating": 5
-          }
-        },
-        "r3": {
-          "type": "review",
-          "settings": {
-            "text": "Easy install, tracked the whole way. Perfect over our island.",
-            "author": "Jen, US",
-            "rating": 5
-          }
-        },
-        "r4": {
-          "type": "review",
-          "settings": {
-            "text": "The porch pendant made our entrance feel brand new.",
-            "author": "Lukas, DE",
-            "rating": 5
-          }
-        },
-        "r5": {
-          "type": "review",
-          "settings": {
-            "text": "Packaging was excellent and the brass finish is lovely.",
-            "author": "Chloe, US",
-            "rating": 5
-          }
-        }
-      },
-      "block_order": [
-        "r1",
-        "r2",
-        "r3",
-        "r4",
-        "r5"
-      ],
-      "disabled": true,
-      "settings": {
-        "demo_images": true,
-        "heading": "What customers say",
-        "subheading": ""
       }
     },
     "ugc": {
@@ -686,42 +438,296 @@
         "t_link": ""
       }
     },
-    "col_pendant": {
-      "type": "featured-collection",
-      "settings": {
-        "eyebrow": "THE COLLECTION",
-        "heading": "Pendant lights",
-        "subheading": "Glass, metal and woven pendants for dining tables, kitchen islands, entries and porches.",
-        "collection": "pendant-lights",
-        "limit": 8,
-        "button_label": "View all pendant lights",
-        "button_link": "shopify://collections/pendant-lights",
-        "demo": "kitchen",
-        "all_label": "All",
-        "loc_badges": true
-      },
+    "cats": {
+      "type": "category-circles",
       "blocks": {
-        "f_in": {
-          "type": "filter",
+        "c1": {
+          "type": "category",
           "settings": {
-            "label": "Indoor",
-            "collection": "indoor-pendant-lights",
-            "badge": "Indoor"
+            "collection": "pendant-lights",
+            "label": "Pendants"
           }
         },
-        "f_out": {
-          "type": "filter",
+        "c2": {
+          "type": "category",
           "settings": {
-            "label": "Outdoor",
-            "collection": "outdoor-pendant-lights",
-            "badge": "Outdoor · IP44"
+            "collection": "chandeliers",
+            "label": "Chandeliers"
+          }
+        },
+        "c3": {
+          "type": "category",
+          "settings": {
+            "collection": "office-lighting",
+            "label": "Office Lighting"
+          }
+        },
+        "c4": {
+          "type": "category",
+          "settings": {
+            "collection": "kitchen-lighting",
+            "label": "Kitchen Lighting"
+          }
+        },
+        "c5": {
+          "type": "category",
+          "settings": {
+            "collection": "outdoor-wall-lights",
+            "label": "Wall lights"
+          }
+        },
+        "c6": {
+          "type": "category",
+          "settings": {
+            "collection": "ceiling-lighting",
+            "label": "Ceiling Lighting"
+          }
+        },
+        "c7": {
+          "type": "category",
+          "settings": {
+            "collection": "pillar-post-lights",
+            "label": "Pillar & Post Light"
+          }
+        },
+        "c8": {
+          "type": "category",
+          "settings": {
+            "collection": "flush-mount-lights",
+            "label": "Flush Mount Lights"
+          }
+        },
+        "c9": {
+          "type": "category",
+          "settings": {
+            "collection": "solar-outdoor-lights",
+            "label": "Solar Outdoor Lights"
+          }
+        },
+        "c10": {
+          "type": "category",
+          "settings": {
+            "collection": "garden-path-lights",
+            "label": "Garden & Path Lights"
           }
         }
       },
       "block_order": [
-        "f_in",
-        "f_out"
-      ]
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Shop by category"
+      }
+    },
+    "tabs": {
+      "type": "product-tabs",
+      "blocks": {
+        "t1": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "label": "Best sellers",
+            "collection": "best-sellers"
+          }
+        },
+        "t2": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "label": "New in",
+            "collection": "new-in"
+          }
+        },
+        "t3": {
+          "type": "tab",
+          "settings": {
+            "label": "Indoor",
+            "collection": "indoor-lighting"
+          }
+        },
+        "t4": {
+          "type": "tab",
+          "settings": {
+            "label": "Outdoor",
+            "collection": "outdoor-lighting"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ],
+      "disabled": true,
+      "settings": {
+        "limit": 5,
+        "columns": 5,
+        "view_all_label": "View all"
+      }
+    },
+    "col_indoor": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "eyebrow": "INDOOR COLLECTION",
+        "heading": "The living room edit",
+        "subheading": "Pendants, lamps and chandeliers chosen to bring visual warmth to living spaces.",
+        "collection": "living-room-lighting",
+        "limit": 8,
+        "button_label": "Shop all indoor",
+        "button_link": "shopify://collections/indoor-lighting",
+        "demo": "indoor",
+        "all_label": "All",
+        "loc_badges": true
+      }
+    },
+    "col_outdoor": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "eyebrow": "OUTDOOR COLLECTION",
+        "heading": "Porch & garden",
+        "subheading": "Wall, porch and garden lighting for entrances, pathways and facades.",
+        "collection": "garden-path-lights",
+        "limit": 8,
+        "button_label": "Shop all outdoor",
+        "button_link": "shopify://collections/outdoor-lighting",
+        "demo": "outdoor",
+        "all_label": "All",
+        "loc_badges": true
+      }
+    },
+    "rooms": {
+      "type": "room-grid",
+      "blocks": {
+        "r1": {
+          "type": "room",
+          "settings": {
+            "image": "shopify://shop_images/avron-room-living-portrait.webp",
+            "label": "Living room",
+            "link": "shopify://collections/living-room-lighting"
+          }
+        },
+        "r2": {
+          "type": "room",
+          "settings": {
+            "image": "shopify://shop_images/avron-room-dining-portrait.webp",
+            "label": "Dining",
+            "link": "shopify://collections/dining-room-lighting"
+          }
+        },
+        "r3": {
+          "type": "room",
+          "settings": {
+            "image": "shopify://shop_images/avron-room-kitchen-portrait.webp",
+            "label": "Kitchen",
+            "link": "shopify://collections/kitchen-lighting"
+          }
+        },
+        "r4": {
+          "type": "room",
+          "settings": {
+            "image": "shopify://shop_images/avron-room-porch-portrait.webp",
+            "label": "Front porch",
+            "link": "shopify://collections/bathroom-lighting"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Shop by room"
+      }
+    },
+    "col_kitchen": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "eyebrow": "KITCHEN COLLECTION",
+        "heading": "Kitchen Lighting",
+        "subheading": "Pendants and linear lights for islands, counters and dining tables.",
+        "collection": "kitchen-lighting",
+        "limit": 8,
+        "button_label": "Shop kitchen lighting",
+        "button_link": "shopify://collections/kitchen-lighting",
+        "demo": "kitchen",
+        "all_label": "All",
+        "loc_badges": true
+      }
+    },
+    "reviews": {
+      "type": "reviews",
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {
+            "text": "Looks even better in person. The glow is warm without being yellow.",
+            "author": "Sarah, UK",
+            "rating": 5
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "text": "Solar post caps are bright enough for the whole driveway.",
+            "author": "Mark, AU",
+            "rating": 5
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "text": "Easy install, tracked the whole way. Perfect over our island.",
+            "author": "Jen, US",
+            "rating": 5
+          }
+        },
+        "r4": {
+          "type": "review",
+          "settings": {
+            "text": "The porch pendant made our entrance feel brand new.",
+            "author": "Lukas, DE",
+            "rating": 5
+          }
+        },
+        "r5": {
+          "type": "review",
+          "settings": {
+            "text": "Packaging was excellent and the brass finish is lovely.",
+            "author": "Chloe, US",
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "disabled": true,
+      "settings": {
+        "demo_images": true,
+        "heading": "What customers say",
+        "subheading": ""
+      }
     }
   },
   "order": [
