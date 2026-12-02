@@ -189,8 +189,8 @@
         "demo": "kitchen",
         "all_label": "All",
         "loc_badges": true,
-        "padding_top": 64,
-        "padding_bottom": 0,
+        "padding_top": 80,
+        "padding_bottom": 80,
         "padding_top_m": 60,
         "padding_bottom_m": 60
       }
@@ -319,7 +319,11 @@
         "heading_right": "Not sure which warmth?",
         "button_label": "",
         "button_link": "",
-        "mobile_warmth_first": true
+        "mobile_warmth_first": true,
+        "padding_top": 80,
+        "padding_bottom": 0,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
       }
     },
     "faq": {
