@@ -1,5 +1,5 @@
 {%- if section.settings.show_mobile_chips -%}<div class="hero-mchips">{%- assign chips = section.settings.mobile_chips | split: ',' -%}{%- for c in chips -%}{%- assign ct = c | strip -%}<a href="{{ routes.search_url }}?q={{ ct | url_encode }}" class="hero-mchip">{{ ct }}</a>{%- endfor -%}</div>{%- endif -%}
-<section class="hero page-w">
+<section class="hero page-w{% if section.settings.layout == 'full' %} hero--full{% endif %}">
   <div class="hero__main" data-slideshow data-autoplay="{{ section.settings.autoplay }}" data-speed="{{ section.settings.speed }}">
     {%- for block in section.blocks -%}
       {%- liquid
@@ -11,6 +11,7 @@
       <div class="hero__slide{% if forloop.first %} is-active{% endif %}" {{ block.shopify_attributes }}>
         {%- if block.settings.image -%}
           {{ block.settings.image | image_url: width: 2200 | image_tag: widths: '750,1100,1500,1900,2200', sizes: '(min-width: 990px) 66vw, 100vw', class: 'hero__img', loading: ld, alt: block.settings.heading }}
+        {%- elsif section.settings.layout == 'full' and forloop.first -%}{% render 'demo-img', src: 'av-hero-pendant.jpg', class: 'hero__img', loading: ld %}
         {%- else -%}{%- assign hd = 'av-03.jpg,av-04.jpg,av-02.jpg' | split: ',' -%}{%- assign hk = forloop.index0 | modulo: 3 -%}{% render 'demo-img', src: hd[hk], class: 'hero__img', loading: ld %}{%- endif -%}
         <div class="hero__shade" style="--shade:{{ section.settings.shade | divided_by: 100.0 }}"></div>
         <div class="hero__copy">
@@ -29,6 +30,7 @@
       <div class="hero__dots">{%- for block in section.blocks -%}<button type="button" class="hero__dot{% if forloop.first %} is-active{% endif %}" aria-label="Slide {{ forloop.index }}"></button>{%- endfor -%}</div>
     {%- endif -%}
   </div>
+  {%- unless section.settings.layout == 'full' -%}
   <div class="hero__side">
     {%- for i in (1..2) -%}
       {%- liquid
@@ -45,6 +47,7 @@
       {%- endif -%}
     {%- endfor -%}
   </div>
+  {%- endunless -%}
   {%- if section.settings.mtrust_show -%}<div class="hero__mtrust">{%- if section.settings.mtrust_1 != blank -%}<span>{%- if section.settings.mtrust_stars -%}<i>★★★★★</i> {% endif -%}{{ section.settings.mtrust_1 }}</span>{%- endif -%}{%- if section.settings.mtrust_2 != blank -%}<span>{{ section.settings.mtrust_2 }}</span>{%- endif -%}</div>{%- endif -%}
 </section>
 {% schema %}
@@ -53,6 +56,22 @@
   "tag": "section",
   "class": "section-hero",
   "settings": [
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Split — slides + 2 side cards"
+        },
+        {
+          "value": "full",
+          "label": "Full-bleed — one wide image (19a2)"
+        }
+      ],
+      "default": "split"
+    },
     {
       "type": "checkbox",
       "id": "autoplay",
