@@ -1,4 +1,8 @@
-<section class="page-w sec">
+<section class="page-w sec xmgp-{{ section.id }}">
+<style>
+  .xmgp-{{ section.id }}{padding-top:{{ section.settings.padding_top }}px!important;padding-bottom:{{ section.settings.padding_bottom }}px!important}
+  @media (max-width:989px){.xmgp-{{ section.id }}{padding-top:{{ section.settings.padding_top_m }}px!important;padding-bottom:{{ section.settings.padding_bottom_m }}px!important}}
+</style>
   <div class="mg{% if section.settings.mobile_warmth_first %} mg--wfirst{% endif %}">
     <div class="mg__card mg__card--soft">
       <h2 class="h2">{{ section.settings.heading_left }}</h2>
@@ -65,6 +69,50 @@
       "id": "mobile_warmth_first",
       "label": "Mobile: show \"Not sure which warmth?\" first",
       "default": true
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "label": "Top padding (mobile)",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "label": "Bottom padding (mobile)",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 0
     }
   ],
   "blocks": [
