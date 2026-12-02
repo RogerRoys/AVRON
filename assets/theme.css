@@ -2485,3 +2485,11 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
   #FilterDrawer .drawer__panel{z-index:1;top:0;bottom:0;height:100%;max-height:100dvh}
   #FilterDrawer .drawer__overlay{z-index:0}
 }
+
+/* Related products: mobile "View all" under the grid */
+.xrv__mall{display:none}
+@media (max-width:989px){
+  .xrv .xrv__head .xrv__all{display:none!important}
+  .xrv .xrv__mall{display:flex;align-items:center;justify-content:center;margin:20px 0 0;padding:14px 20px;border:1.5px solid #1B1D1A;border-radius:40px;font-weight:600;font-size:14px;color:#1B1D1A;text-decoration:none;transition:background .2s,color .2s}
+  .xrv .xrv__mall:hover{background:#1B1D1A;color:#fff}
+}
