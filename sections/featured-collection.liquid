@@ -1,6 +1,12 @@
 {%- assign c = collections[section.settings.collection] -%}
 <section class="xfc xfcm-{{ section.id }}">
-<style>@media (max-width:989px){.xfcm-{{ section.id }} .xfc__grid>*:nth-child(n+{{ section.settings.mobile_limit | plus: 1 }}){display:none!important}}</style>
+<style>
+  .xfcm-{{ section.id }}{padding-top:{{ section.settings.padding_top }}px!important;padding-bottom:{{ section.settings.padding_bottom }}px!important}
+  @media (max-width:989px){
+    .xfcm-{{ section.id }}{padding-top:{{ section.settings.padding_top_m }}px!important;padding-bottom:{{ section.settings.padding_bottom_m }}px!important}
+    .xfcm-{{ section.id }} .xfc__grid>*:nth-child(n+{{ section.settings.mobile_limit | plus: 1 }}){display:none!important}
+  }
+</style>
   <div class="xfc__head" data-xrv="0">
     <div class="xfc__ht">{%- if section.settings.eyebrow != blank -%}<span class="xfc__eb">{{ section.settings.eyebrow }}</span>{%- endif -%}<h2 class="xfc__h">{{ section.settings.heading }}</h2>{%- if section.settings.subheading != blank -%}<span class="xfc__sub">{{ section.settings.subheading }}</span>{%- endif -%}</div>
     {%- if section.settings.button_label != blank -%}<a href="{% if c != blank %}{{ c.url }}{% else %}{{ section.settings.button_link | default: routes.all_products_collection_url }}{% endif %}" class="xfc__btn">{{ section.settings.button_label }} <span aria-hidden="true">→</span></a>{%- endif -%}
@@ -129,6 +135,50 @@
       "label": "Show filter badge on product cards",
       "default": true,
       "info": "E.g. \"Indoor\" or \"Outdoor · IP44\", taken from the filter the product belongs to."
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "label": "Top padding (mobile)",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "label": "Bottom padding (mobile)",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 0
     }
   ],
   "presets": [
