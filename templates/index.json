@@ -188,7 +188,11 @@
         "button_link": "shopify://collections/pendant-lights",
         "demo": "kitchen",
         "all_label": "All",
-        "loc_badges": true
+        "loc_badges": true,
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
       }
     },
     "story": {
@@ -604,7 +608,11 @@
         "button_link": "shopify://collections/indoor-lighting",
         "demo": "indoor",
         "all_label": "All",
-        "loc_badges": true
+        "loc_badges": true,
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "padding_top_m": 40,
+        "padding_bottom_m": 0
       }
     },
     "col_outdoor": {
@@ -621,7 +629,11 @@
         "button_link": "shopify://collections/outdoor-lighting",
         "demo": "outdoor",
         "all_label": "All",
-        "loc_badges": true
+        "loc_badges": true,
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "padding_top_m": 40,
+        "padding_bottom_m": 0
       }
     },
     "rooms": {
@@ -685,7 +697,11 @@
         "button_link": "shopify://collections/kitchen-lighting",
         "demo": "kitchen",
         "all_label": "All",
-        "loc_badges": true
+        "loc_badges": true,
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "padding_top_m": 40,
+        "padding_bottom_m": 0
       }
     },
     "reviews": {
