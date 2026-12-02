@@ -4,14 +4,36 @@
     <div class="xfc__ht">{%- if section.settings.eyebrow != blank -%}<span class="xfc__eb">{{ section.settings.eyebrow }}</span>{%- endif -%}<h2 class="xfc__h">{{ section.settings.heading }}</h2>{%- if section.settings.subheading != blank -%}<span class="xfc__sub">{{ section.settings.subheading }}</span>{%- endif -%}</div>
     {%- if section.settings.button_label != blank -%}<a href="{% if c != blank %}{{ c.url }}{% else %}{{ section.settings.button_link | default: routes.all_products_collection_url }}{% endif %}" class="xfc__btn">{{ section.settings.button_label }} <span aria-hidden="true">→</span></a>{%- endif -%}
   </div>
-  <div class="xfc__grid">
+  {%- assign fblocks = section.blocks | where: 'type', 'filter' -%}
+  {%- if fblocks.size > 0 -%}
+  <div class="xfc__chips" role="tablist" data-xfc-chips>
+    <button type="button" class="xfc__chip is-on" role="tab" aria-selected="true" data-xfc-chip="all">{{ section.settings.all_label | default: 'All' }}</button>
+    {%- for b in fblocks -%}<button type="button" class="xfc__chip" role="tab" aria-selected="false" data-xfc-chip="{{ b.id }}" {{ b.shopify_attributes }}>{{ b.settings.label }}</button>{%- endfor -%}
+  </div>
+  {%- endif -%}
+  <div class="xfc__grid" data-xfc-panel="all">
     {%- if c != blank and c.products_count > 0 -%}
-      {%- for p in c.products limit: section.settings.limit -%}{% render 'product-card', card_product: p %}{%- endfor -%}
+      {%- for p in c.products limit: section.settings.limit -%}
+        {%- assign bdg = '' -%}
+        {%- if section.settings.loc_badges -%}{%- for b in fblocks -%}{%- if bdg == '' and b.settings.collection != blank -%}{%- for pc in p.collections -%}{%- if pc.id == b.settings.collection.id -%}{%- assign bdg = b.settings.badge | default: b.settings.label -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+        {% render 'product-card', card_product: p, extra_badge: bdg %}
+      {%- endfor -%}
     {%- else -%}
       {%- assign dt = 4 -%}{%- if section.settings.demo == 'outdoor' -%}{%- assign dt = 5 -%}{%- elsif section.settings.demo == 'kitchen' -%}{%- assign dt = 6 -%}{%- endif -%}
       {%- for i in (1..section.settings.limit) -%}{% render 'card-placeholder', n: i, tab: dt %}{%- endfor -%}
     {%- endif -%}
   </div>
+  {%- for b in fblocks -%}
+    {%- assign fcol = b.settings.collection -%}
+    <div class="xfc__grid" data-xfc-panel="{{ b.id }}" hidden>
+      {%- assign bdg = '' -%}{%- if section.settings.loc_badges -%}{%- assign bdg = b.settings.badge | default: b.settings.label -%}{%- endif -%}
+      {%- if fcol != blank and fcol.products_count > 0 -%}
+        {%- for p in fcol.products limit: section.settings.limit -%}{% render 'product-card', card_product: p, extra_badge: bdg %}{%- endfor -%}
+      {%- else -%}
+        <p class="xfc__empty">Choose a collection for “{{ b.settings.label }}” in the theme editor.</p>
+      {%- endif -%}
+    </div>
+  {%- endfor -%}
   {%- if section.settings.button_label != blank -%}<a href="{% if c != blank %}{{ c.url }}{% else %}{{ section.settings.button_link | default: routes.all_products_collection_url }}{% endif %}" class="xfc__mbtn">{{ section.settings.button_label }}</a>{%- endif -%}
 </section>
 {% schema %}
@@ -80,11 +102,54 @@
         }
       ],
       "default": "indoor"
+    },
+    {
+      "type": "header",
+      "content": "Filter chips"
+    },
+    {
+      "type": "text",
+      "id": "all_label",
+      "label": "\"All\" chip label",
+      "default": "All"
+    },
+    {
+      "type": "checkbox",
+      "id": "loc_badges",
+      "label": "Show filter badge on product cards",
+      "default": true,
+      "info": "E.g. \"Indoor\" or \"Outdoor · IP44\", taken from the filter the product belongs to."
     }
   ],
   "presets": [
     {
       "name": "Featured collection"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "filter",
+      "name": "Filter chip",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Chip label",
+          "default": "Indoor"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "text",
+          "id": "badge",
+          "label": "Card badge",
+          "info": "Leave blank to use the chip label."
+        }
+      ]
     }
   ]
 }
