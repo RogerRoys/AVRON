@@ -428,7 +428,7 @@
           "type": "faq",
           "settings": {
             "question": "How will I know where my order is?",
-            "answer": "<p>Once your order ships, you’ll receive an email with your tracking number. Tracking can take up to 24 hours to update, and you can check it any time on our Track Order page.</p>"
+            "answer": "<p>Once your order ships, you’ll receive an email with your tracking number. Tracking can take up to 24 hours to update, and you can check it any time on <a href=\"/pages/track-your-order\" target=\"_blank\" title=\"Track Your Order\">our Track Order page.</a></p>"
           }
         },
         "f5": {
