@@ -13,7 +13,7 @@
       "type": "main-collection",
       "custom_css": [
         ".small {display: none;}",
-        ".coll__bar {border-top: 0px;}"
+        ".coll__bar {border-top: 0px; margin-bottom: 40px;}"
       ],
       "settings": {
         "per_page": 24,
