@@ -380,8 +380,8 @@
         "t_text": "",
         "t_btn": "",
         "t_link": "",
-        "padding_top": 64,
-        "padding_bottom": 64,
+        "padding_top": 80,
+        "padding_bottom": 80,
         "padding_top_m": 40,
         "padding_bottom_m": 40
       }
