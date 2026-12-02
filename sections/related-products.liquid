@@ -9,7 +9,7 @@
   <div class="xrv__panel is-on" data-xrv-panel="ym">
     <div class="grid grid--p{{ section.settings.limit }}" data-recs data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit={{ section.settings.limit }}&intent=related">
       {%- if recommendations.performed? and recommendations.products_count > 0 -%}
-        {%- for p in recommendations.products -%}{% render 'product-card', card_product: p %}{%- endfor -%}
+        {%- for p in recommendations.products -%}{%- assign bdg = '' -%}{%- assign bbg = '' -%}{%- assign bfg = '' -%}{%- if section.settings.show_badges -%}{%- for b in section.blocks -%}{%- if bdg == '' and b.settings.collection != blank -%}{%- for pc in p.collections -%}{%- if pc.id == b.settings.collection.id -%}{%- assign bdg = b.settings.label -%}{%- assign bbg = b.settings.badge_bg -%}{%- assign bfg = b.settings.badge_fg -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endif -%}{% render 'product-card', card_product: p, extra_badge: bdg, extra_bg: bbg, extra_fg: bfg %}{%- endfor -%}
       {%- endif -%}
     </div>
   </div>
@@ -18,7 +18,8 @@
     <div class="grid grid--p{{ section.settings.limit }}" data-xrv-grid></div>
     <div class="xrv__empty" data-xrv-empty hidden><b>No recently viewed products yet</b><span>Products you look at will appear here.</span></div>
   </div>
-  <script type="application/json" data-xrv-me>{"handle":{{ product.handle | json }},"title":{{ product.title | json }},"url":{{ product.url | json }},"type":{{ product.type | default: product.collections.first.title | json }},"price":{% if settings.currency_code_enabled %}{{ product.price | money_with_currency | json }}{% else %}{{ product.price | money | json }}{% endif %},"img":{{ product.featured_media | image_url: width: 600 | json }},"img2":{% if product.media[1] %}{{ product.media[1] | image_url: width: 600 | json }}{% else %}""{% endif %}}</script>
+  {%- assign bdg = '' -%}{%- assign bbg = '' -%}{%- assign bfg = '' -%}{%- if section.settings.show_badges -%}{%- for b in section.blocks -%}{%- if bdg == '' and b.settings.collection != blank -%}{%- for pc in product.collections -%}{%- if pc.id == b.settings.collection.id -%}{%- assign bdg = b.settings.label -%}{%- assign bbg = b.settings.badge_bg -%}{%- assign bfg = b.settings.badge_fg -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+  <script type="application/json" data-xrv-me>{"badge":{{ bdg | json }},"bbg":{{ bbg | json }},"bfg":{{ bfg | json }},"handle":{{ product.handle | json }},"title":{{ product.title | json }},"url":{{ product.url | json }},"type":{{ product.type | default: product.collections.first.title | json }},"price":{% if settings.currency_code_enabled %}{{ product.price | money_with_currency | json }}{% else %}{{ product.price | money | json }}{% endif %},"img":{{ product.featured_media | image_url: width: 600 | json }},"img2":{% if product.media[1] %}{{ product.media[1] | image_url: width: 600 | json }}{% else %}""{% endif %}}</script>
   {%- endif -%}
 </section>
 {% schema %}
@@ -72,6 +73,50 @@
       "step": 8,
       "unit": "px",
       "default": 96
+    },
+    {
+      "type": "header",
+      "content": "Badges"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_badges",
+      "label": "Show badges on product cards",
+      "default": true,
+      "info": "Add a Badge block for each collection, e.g. Indoor or Outdoor · IP44."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "badge",
+      "name": "Badge",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Badge text",
+          "default": "Indoor"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection",
+          "info": "Products in this collection show this badge."
+        },
+        {
+          "type": "color",
+          "id": "badge_bg",
+          "label": "Badge background",
+          "default": "#FFFFFF"
+        },
+        {
+          "type": "color",
+          "id": "badge_fg",
+          "label": "Badge text colour",
+          "default": "#1B1D1A"
+        }
+      ]
     }
   ]
 }
