@@ -339,8 +339,8 @@
           "settings": {
             "label": "Ourdoor",
             "collection": "outdoor-pendant-lights",
-            "badge_bg": "#2F4A3A",
-            "badge_fg": "#FFFFFF"
+            "badge_bg": "#2f4a3a",
+            "badge_fg": "#ffffff"
           }
         }
       },
@@ -523,7 +523,11 @@
       "settings": {
         "heading": "#AvronAtHome",
         "text": "Tag us on Instagram to be featured",
-        "overlay": "Shop the look"
+        "overlay": "Shop the look",
+        "padding_top": 64,
+        "padding_bottom": 80,
+        "padding_top_m": 40,
+        "padding_bottom_m": 40
       }
     }
   },
