@@ -11,6 +11,9 @@
   "sections": {
     "main": {
       "type": "main-collection",
+      "custom_css": [
+        ".small {display: none;}"
+      ],
       "settings": {
         "per_page": 24,
         "columns": 4,

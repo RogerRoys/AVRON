@@ -693,5 +693,11 @@ sec.querySelectorAll('[data-xfc-chip]').forEach(function(c){var on=c===b;c.class
 sec.querySelectorAll('[data-xfc-panel]').forEach(function(p){var on=p.getAttribute('data-xfc-panel')===id;p.hidden=!on;if(on){p.classList.remove('is-enter');void p.offsetWidth;p.classList.add('is-enter');}});});
 
 /* Filter drawer: mount on <body> so it opens above the sticky header */
-(function(){function mv(){var d=document.getElementById('FilterDrawer');if(d&&d.parentNode!==document.body){var f=d.querySelector('form');document.body.appendChild(d);}}
-if(document.readyState!=='loading')mv();else document.addEventListener('DOMContentLoaded',mv);document.addEventListener('shopify:section:load',mv);})();
+(function(){var mq=window.matchMedia('(max-width: 989px)'),mark=null;
+function place(){var d=document.getElementById('FilterDrawer');if(!d)return;
+  if(!mark){mark=document.createComment('FilterDrawer');d.parentNode.insertBefore(mark,d);}
+  if(mq.matches){if(d.parentNode!==document.body)document.body.appendChild(d);}
+  else if(mark.parentNode&&d.previousSibling!==mark){mark.parentNode.insertBefore(d,mark.nextSibling);d.classList.remove('is-open');d.setAttribute('aria-hidden','true');document.documentElement.classList.remove('is-locked');document.body.classList.remove('is-locked');}}
+if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+if(document.readyState!=='loading')place();else document.addEventListener('DOMContentLoaded',place);
+document.addEventListener('shopify:section:load',function(){mark=null;place();});})();
