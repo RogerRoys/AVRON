@@ -396,6 +396,55 @@
         "padding_bottom_m": 40
       }
     },
+    "warranty_promise_bgCaBB": {
+      "type": "warranty-promise",
+      "blocks": {
+        "row_d638Cp": {
+          "type": "row",
+          "settings": {
+            "label": "Length",
+            "value": "12 months from delivery"
+          }
+        },
+        "row_fyEACy": {
+          "type": "row",
+          "settings": {
+            "label": "Covers",
+            "value": "Manufacturing defects"
+          }
+        },
+        "row_dHwpMp": {
+          "type": "row",
+          "settings": {
+            "label": "Reply time",
+            "value": "12–24 hours"
+          }
+        }
+      },
+      "block_order": [
+        "row_d638Cp",
+        "row_fyEACy",
+        "row_dHwpMp"
+      ],
+      "disabled": true,
+      "name": "Warranty promise",
+      "settings": {
+        "image": "shopify://shop_images/BrassAura___Elegant_Adjustable_Amber_Glass_Kitchen_Pendant_Lighting_4.jpg",
+        "image_side": "left",
+        "image_height": 440,
+        "card_bg": "#F5F3EF",
+        "eyebrow": "PEACE OF MIND",
+        "heading": "Light you can rely on.",
+        "text": "<p>Every product includes a 1-year warranty on manufacturing defects. If a covered fault appears, we'll repair, replace or refund it — no runaround.</p>",
+        "rows_mobile": false,
+        "button_label": "Read More",
+        "button_link": "shopify://pages/1-year-warranty",
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "padding_top_m": 40,
+        "padding_bottom_m": 0
+      }
+    },
     "ugc": {
       "type": "ugc-gallery",
       "blocks": {
@@ -774,6 +823,7 @@
     "story",
     "guide",
     "faq",
+    "warranty_promise_bgCaBB",
     "ugc",
     "cats",
     "tabs",
