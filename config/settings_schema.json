@@ -1,8 +1,8 @@
 [
   {
     "name": "theme_info",
-    "theme_name": "Avron 1d Conversion First",
-    "theme_version": "1.10.39",
+    "theme_name": "Avron",
+    "theme_version": "1.0.0",
     "theme_author": "Roys Studio",
     "theme_documentation_url": "https://roys.studio",
     "theme_support_url": "https://roys.studio"
@@ -344,6 +344,116 @@
         "id": "badge_new",
         "label": "Show \"New\" badges",
         "default": true
+      },
+      {
+        "type": "paragraph",
+        "content": "Custom badges: pick a collection and every product in it shows this badge on product cards (home, collection pages, related products, search). A section-level badge (e.g. the Pendant lights filter chips) takes priority."
+      },
+      {
+        "type": "header",
+        "content": "Custom badge 1"
+      },
+      {
+        "type": "collection",
+        "id": "cb1_collection",
+        "label": "Collection"
+      },
+      {
+        "type": "text",
+        "id": "cb1_text",
+        "label": "Badge text",
+        "default": "Indoor"
+      },
+      {
+        "type": "color",
+        "id": "cb1_bg",
+        "label": "Badge background",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "cb1_fg",
+        "label": "Badge text colour",
+        "default": "#1B1D1A"
+      },
+      {
+        "type": "header",
+        "content": "Custom badge 2"
+      },
+      {
+        "type": "collection",
+        "id": "cb2_collection",
+        "label": "Collection"
+      },
+      {
+        "type": "text",
+        "id": "cb2_text",
+        "label": "Badge text",
+        "default": "Outdoor · IP44"
+      },
+      {
+        "type": "color",
+        "id": "cb2_bg",
+        "label": "Badge background",
+        "default": "#2F4A3A"
+      },
+      {
+        "type": "color",
+        "id": "cb2_fg",
+        "label": "Badge text colour",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "header",
+        "content": "Custom badge 3"
+      },
+      {
+        "type": "collection",
+        "id": "cb3_collection",
+        "label": "Collection"
+      },
+      {
+        "type": "text",
+        "id": "cb3_text",
+        "label": "Badge text"
+      },
+      {
+        "type": "color",
+        "id": "cb3_bg",
+        "label": "Badge background",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "cb3_fg",
+        "label": "Badge text colour",
+        "default": "#1B1D1A"
+      },
+      {
+        "type": "header",
+        "content": "Custom badge 4"
+      },
+      {
+        "type": "collection",
+        "id": "cb4_collection",
+        "label": "Collection"
+      },
+      {
+        "type": "text",
+        "id": "cb4_text",
+        "label": "Badge text"
+      },
+      {
+        "type": "color",
+        "id": "cb4_bg",
+        "label": "Badge background",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "cb4_fg",
+        "label": "Badge text colour",
+        "default": "#1B1D1A"
       }
     ]
   },
