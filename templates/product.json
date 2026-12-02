@@ -446,8 +446,8 @@
           "settings": {
             "label": "Ourdoor",
             "collection": "outdoor-pendant-lights",
-            "badge_bg": "#ffffff",
-            "badge_fg": "#2F4A3A"
+            "badge_bg": "#2F4A3A",
+            "badge_fg": "#FFFFFF"
           }
         }
       },
