@@ -103,7 +103,7 @@
           "settings": {
             "heading": "Returns",
             "use_description": false,
-            "content": "<p>Request a return within 30 days of receiving your order. Items must be unused, in their original condition, with all packaging, accessories and documentation.</p><p>Email support@heitz.shop with your order number to start a return. Refunds are processed within 14 days of receiving the item, to your original payment method.</p><p>Change-of-mind return shipping is paid by you; if an item arrives damaged, faulty or incorrect, we cover it.</p>",
+            "content": "<p>Request a return within 30 days of receiving your order. Items must be unused, in their original condition, with all packaging, accessories and documentation.</p><p>Email <a href=\"mailto:support@avron.shop\" target=\"_blank\" title=\"mailto:support@avron.shop\">support@avron.shop</a> with your order number to start a return. Refunds are processed within 14 days of receiving the item, to your original payment method.</p><p>Change-of-mind return shipping is paid by you; if an item arrives damaged, faulty or incorrect, we cover it.</p>",
             "page": "",
             "open": false
           }
@@ -295,7 +295,11 @@
         "heading_right": "Not sure which warmth?",
         "button_label": "",
         "button_link": "",
-        "mobile_warmth_first": true
+        "mobile_warmth_first": true,
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "padding_top_m": 40,
+        "padding_bottom_m": 0
       }
     },
     "outdoor": {
@@ -312,7 +316,11 @@
         "button_link": "shopify://collections/outdoor-lighting",
         "demo": "outdoor",
         "all_label": "All",
-        "loc_badges": true
+        "loc_badges": true,
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "padding_top_m": 40,
+        "padding_bottom_m": 0
       }
     },
     "reviews": {
