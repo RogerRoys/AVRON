@@ -686,3 +686,8 @@ function sync(){document.querySelectorAll('.xft__acc').forEach(function(d){if(mq
 document.addEventListener('click',function(e){var s=e.target.closest('.xft__acc > summary');if(s&&mq.matches){e.preventDefault();s.parentNode.open=true;}},true);
 if(mq.addEventListener)mq.addEventListener('change',sync);else if(mq.addListener)mq.addListener(sync);
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);})();
+
+/* Featured collection filter chips */
+document.addEventListener('click',function(e){var b=e.target.closest('[data-xfc-chip]');if(!b)return;var sec=b.closest('.xfc');if(!sec)return;var id=b.getAttribute('data-xfc-chip');
+sec.querySelectorAll('[data-xfc-chip]').forEach(function(c){var on=c===b;c.classList.toggle('is-on',on);c.setAttribute('aria-selected',on);});
+sec.querySelectorAll('[data-xfc-panel]').forEach(function(p){var on=p.getAttribute('data-xfc-panel')===id;p.hidden=!on;if(on){p.classList.remove('is-enter');void p.offsetWidth;p.classList.add('is-enter');}});});
