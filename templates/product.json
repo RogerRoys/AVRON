@@ -322,72 +322,6 @@
         "subheading": ""
       }
     },
-    "pfaq": {
-      "type": "faq-support",
-      "blocks": {
-        "f1": {
-          "type": "faq",
-          "settings": {
-            "question": "Do I need an electrician?",
-            "answer": "<p>Hardwired fittings must be installed by a licensed electrician in Australia. Plug-in lamps and solar lights don’t need one.</p>"
-          }
-        },
-        "f2": {
-          "type": "faq",
-          "settings": {
-            "question": "Which bulb does it take, and is it included?",
-            "answer": "<p>The bulb or fitting type, and whether a bulb is included, are listed in the Specifications above.</p>"
-          }
-        },
-        "f3": {
-          "type": "faq",
-          "settings": {
-            "question": "How long will delivery take?",
-            "answer": "<p>Orders are processed within 1–3 business days and usually arrive within 8–15 business days in total. Shipping is free and tracked.</p>"
-          }
-        },
-        "f4": {
-          "type": "faq",
-          "settings": {
-            "question": "How will I know where my order is?",
-            "answer": "<p>Once your order ships, you’ll receive an email with your tracking number. Tracking can take up to 24 hours to update, and you can check it any time on our Track Order page.</p>"
-          }
-        },
-        "f5": {
-          "type": "faq",
-          "settings": {
-            "question": "What does the warranty cover?",
-            "answer": "<p>A 1-year warranty covers manufacturing defects from the date of delivery. It doesn’t cover incorrect installation, misuse, accidental damage or normal wear and tear.</p>"
-          }
-        },
-        "f6": {
-          "type": "faq",
-          "settings": {
-            "question": "Can I return it if it doesn’t suit my space?",
-            "answer": "<p>Yes. You can request a return within 30 days of receiving your order, as long as the item is unused and in its original packaging. Change-of-mind return shipping is paid by you.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "f1",
-        "f2",
-        "f3",
-        "f4",
-        "f5",
-        "f6"
-      ],
-      "settings": {
-        "heading": "Product FAQ",
-        "w_title": "1-year voluntary warranty",
-        "w_text": "Electrical, wiring and LED faults covered. Repair, replace or refund.",
-        "w_link_label": "Warranty details",
-        "w_link": "shopify://pages/1-year-warranty",
-        "t_title": "",
-        "t_text": "",
-        "t_btn": "",
-        "t_link": ""
-      }
-    },
     "related": {
       "type": "related-products",
       "blocks": {
@@ -465,6 +399,132 @@
         "btn2_label": "Visit the lighting guide",
         "btn2_link": "shopify://pages/lighting-guide"
       }
+    },
+    "pfaq": {
+      "type": "faq-support",
+      "blocks": {
+        "f1": {
+          "type": "faq",
+          "settings": {
+            "question": "Do I need an electrician?",
+            "answer": "<p>Hardwired fittings must be installed by a licensed electrician in Australia. Plug-in lamps and solar lights don’t need one.</p>"
+          }
+        },
+        "f2": {
+          "type": "faq",
+          "settings": {
+            "question": "Which bulb does it take, and is it included?",
+            "answer": "<p>The bulb or fitting type, and whether a bulb is included, are listed in the Specifications above.</p>"
+          }
+        },
+        "f3": {
+          "type": "faq",
+          "settings": {
+            "question": "How long will delivery take?",
+            "answer": "<p>Orders are processed within 1–3 business days and usually arrive within 8–15 business days in total. Shipping is free and tracked.</p>"
+          }
+        },
+        "f4": {
+          "type": "faq",
+          "settings": {
+            "question": "How will I know where my order is?",
+            "answer": "<p>Once your order ships, you’ll receive an email with your tracking number. Tracking can take up to 24 hours to update, and you can check it any time on our Track Order page.</p>"
+          }
+        },
+        "f5": {
+          "type": "faq",
+          "settings": {
+            "question": "What does the warranty cover?",
+            "answer": "<p>A 1-year warranty covers manufacturing defects from the date of delivery. It doesn’t cover incorrect installation, misuse, accidental damage or normal wear and tear.</p>"
+          }
+        },
+        "f6": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I return it if it doesn’t suit my space?",
+            "answer": "<p>Yes. You can request a return within 30 days of receiving your order, as long as the item is unused and in its original packaging. Change-of-mind return shipping is paid by you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f6"
+      ],
+      "settings": {
+        "heading": "Product FAQ",
+        "w_title": "1-year voluntary warranty",
+        "w_text": "Electrical, wiring and LED faults covered. Repair, replace or refund.",
+        "w_link_label": "Warranty details",
+        "w_link": "shopify://pages/1-year-warranty",
+        "t_title": "",
+        "t_text": "",
+        "t_btn": "",
+        "t_link": ""
+      }
+    },
+    "ugc_gallery_chLmra": {
+      "type": "ugc-gallery",
+      "blocks": {
+        "image_NqQiEk": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-sphere.webp",
+            "link": ""
+          }
+        },
+        "image_4hMe9c": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-entrance.webp",
+            "link": ""
+          }
+        },
+        "image_GaY8gy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-pendant.webp",
+            "link": ""
+          }
+        },
+        "image_LG9PBN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-gate.webp",
+            "link": ""
+          }
+        },
+        "image_NUBaB3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-bathroom.webp",
+            "link": ""
+          }
+        },
+        "image_7rN33W": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-study.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_NqQiEk",
+        "image_4hMe9c",
+        "image_GaY8gy",
+        "image_LG9PBN",
+        "image_NUBaB3",
+        "image_7rN33W"
+      ],
+      "settings": {
+        "heading": "#AvronAtHome",
+        "text": "Tag us on Instagram to be featured",
+        "overlay": "Shop the look"
+      }
     }
   },
   "order": [
@@ -475,6 +535,7 @@
     "reviews",
     "related",
     "story",
-    "pfaq"
+    "pfaq",
+    "ugc_gallery_chLmra"
   ]
 }
