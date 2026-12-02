@@ -27,7 +27,7 @@
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>Guidance on choosing, installing and receiving your lighting. If something isn’t covered here, we’re happy to help.</p>"
+            "text": "<p>Guidance on choosing, receiving and returning your lighting. If something isn’t covered here, we’re happy to help.</p>"
           }
         }
       },
@@ -49,161 +49,121 @@
         "q0": {
           "type": "faq",
           "settings": {
-            "group": "Shipping & delivery",
-            "question": "Where do you ship to?",
-            "answer": "<p>We currently ship to customers in Australia only.</p>"
+            "group": "About Avron",
+            "question": "What is Avron all about?",
+            "answer": "<p>Avron makes thoughtfully designed lighting easier to understand, choose and live with. We keep the range edited, show every fitting at believable scale, and explain dimensions, installation and suitability in plain English. <a href=\"/pages/about-us\">Read our story</a>.</p>"
           }
         },
         "q1": {
           "type": "faq",
           "settings": {
-            "group": "Shipping & delivery",
-            "question": "How much does shipping cost?",
-            "answer": "<p>Shipping is free and tracked on every order. Delivery costs are already included in the product price, so there are no additional shipping charges at checkout unless clearly stated otherwise.</p>"
+            "group": "About Avron",
+            "question": "What makes your lighting different?",
+            "answer": "<p>Every piece is chosen for its form, material, proportion and the quality of light it gives. We focus on fewer, considered pieces rather than an endless range, so it’s easier to find the right fit for your space.</p>"
           }
         },
         "q2": {
           "type": "faq",
           "settings": {
-            "group": "Shipping & delivery",
-            "question": "How long will my order take to arrive?",
-            "answer": "<p>Orders are processed within 1–3 business days, then shipping usually takes 7–12 business days. Estimated total delivery time is 8–15 business days. Delivery times are estimates and are not guaranteed.</p>"
+            "group": "About Avron",
+            "question": "What style of lighting do you offer?",
+            "answer": "<p>Calm, modern pieces in glass, metal, stone and natural textures — designed to add warmth and atmosphere without overpowering a room.</p>"
           }
         },
         "q3": {
           "type": "faq",
           "settings": {
-            "group": "Shipping & delivery",
-            "question": "When is my order processed?",
-            "answer": "<p>Orders are processed Monday to Friday, excluding public holidays. Orders placed before 17:00 (EST) are typically processed the same day; orders placed after this time are processed on the following business day.</p>"
+            "group": "About Avron",
+            "question": "Which rooms are your lights suitable for?",
+            "answer": "<p>Our range covers dining rooms, kitchens, living areas, bedrooms, entries and covered outdoor spaces. Each product page lists the dimensions, IP rating and installation details so you can check it suits your space.</p>"
           }
         },
         "q4": {
           "type": "faq",
           "settings": {
-            "group": "Tracking & orders",
-            "question": "How do I track my order?",
-            "answer": "<p>Once your order has been dispatched, you’ll receive a shipping confirmation email with your tracking number and courier details. You can track your order at any time using our <a href=\"/pages/track-order\">Track Order page</a>.</p>"
+            "group": "About Avron",
+            "question": "Can you help me choose the right light?",
+            "answer": "<p>Yes. Send us your room size, ceiling height and a photo, and we’ll help with sizing, finishes and suitability before you order. You can also read our <a href=\"/pages/lighting-guide\">Lighting Guide</a>.</p>"
           }
         },
         "q5": {
           "type": "faq",
           "settings": {
-            "group": "Tracking & orders",
-            "question": "Why isn’t my tracking updating yet?",
-            "answer": "<p>Please allow up to 24 hours for tracking updates to appear after dispatch.</p>"
+            "group": "Shipping & delivery",
+            "question": "Where do you ship to?",
+            "answer": "<p>We currently ship to customers in Australia only. Shipping is free and tracked on every order.</p>"
           }
         },
         "q6": {
           "type": "faq",
           "settings": {
-            "group": "Tracking & orders",
-            "question": "Which carriers do you use?",
-            "answer": "<p>Deliveries within Australia are handled by Australia Post or equivalent trusted couriers such as Aramex or CouriersPlease. Orders may be fulfilled from our international fulfilment centres, and all shipments include full tracking from dispatch to delivery.</p>"
+            "group": "Shipping & delivery",
+            "question": "Where do orders ship from?",
+            "answer": "<p>Orders are fulfilled by our trusted fulfilment partners, including international fulfilment centres, and sent directly to your door with full tracking from dispatch to delivery.</p>"
           }
         },
         "q7": {
           "type": "faq",
           "settings": {
-            "group": "Tracking & orders",
-            "question": "Can I cancel my order?",
-            "answer": "<p>Orders can be cancelled before they are shipped. Contact us in time and we’ll refund you in full to your original payment method. Once your parcel is on its way, cancellation is no longer possible, so please reach out to our customer support team as soon as you can.</p>"
+            "group": "Shipping & delivery",
+            "question": "How long does it take to process my order?",
+            "answer": "<p>Orders are processed within 1–3 business days, Monday to Friday, excluding public holidays. Orders placed before 17:00 (EST) are typically processed the same day.</p>"
           }
         },
         "q8": {
           "type": "faq",
           "settings": {
-            "group": "Returns & refunds",
-            "question": "What is your returns policy?",
-            "answer": "<p>You can request a return within 30 days of receiving your order. Items must be unused, in their original condition, and returned with original packaging, accessories and documentation.</p>"
+            "group": "Shipping & delivery",
+            "question": "When will I receive my tracking number?",
+            "answer": "<p>You’ll receive a shipping confirmation email with your tracking number as soon as your order is dispatched. You can follow it on our <a href=\"/pages/track-order\">Track Order page</a> — please allow up to 24 hours for updates to appear.</p>"
           }
         },
         "q9": {
           "type": "faq",
           "settings": {
-            "group": "Returns & refunds",
-            "question": "How do I request a return?",
-            "answer": "<p>Email <a href=\"mailto:support@heitz.shop\">support@heitz.shop</a> with your order number, the reason for the request, and photos or videos if applicable. Our support team will review your request, provide return instructions and the return address. All returns must be sent using a trackable shipping service.</p>"
+            "group": "Shipping & delivery",
+            "question": "How long does delivery take?",
+            "answer": "<p>Shipping usually takes 7–12 business days after dispatch, so the estimated total delivery time is 8–15 business days. Delivery times are estimates and may vary with courier conditions.</p>"
           }
         },
         "q10": {
           "type": "faq",
           "settings": {
             "group": "Returns & refunds",
-            "question": "Who pays for return shipping?",
-            "answer": "<p>For change-of-mind returns, return shipping costs are your responsibility and original shipping costs are non-refundable. If you received the wrong product or a damaged or faulty item, we’ll cover return shipping or provide a prepaid return label, with no restocking fee.</p>"
+            "question": "What is your returns policy?",
+            "answer": "<p>You can request a return within 30 days of receiving your order. Items must be unused, in their original condition, and returned with original packaging, accessories and documentation. <a href=\"/policies/refund-policy\">Read the full Refund Policy</a>.</p>"
           }
         },
         "q11": {
           "type": "faq",
           "settings": {
             "group": "Returns & refunds",
-            "question": "When will I get my refund?",
-            "answer": "<p>Refunds are processed within 14 days of receiving the returned item or proof of return, and are issued to the original payment method unless store credit is requested. Gift cards and items damaged or altered by the customer can’t be returned. We don’t offer direct exchanges — please return the original item for a refund or store credit and place a new order.</p>"
+            "question": "How do I start a return?",
+            "answer": "<p>Email <a href=\"mailto:support@heitz.shop\">support@heitz.shop</a> with your order number, the reason for your return, and photos or videos where applicable. Our team will review your request and send return instructions and the return address. All returns must be sent with a trackable service.</p>"
           }
         },
         "q12": {
           "type": "faq",
           "settings": {
-            "group": "Damaged, faulty & warranty",
-            "question": "My order arrived damaged or faulty. What should I do?",
-            "answer": "<p>Please report it as soon as possible and no later than 30 days after delivery, with clear photos of the item and packaging. After review, we’ll arrange a replacement or full refund.</p>"
+            "group": "Returns & refunds",
+            "question": "Who pays for return shipping?",
+            "answer": "<p>For change-of-mind returns, return shipping is your responsibility and original shipping costs are non-refundable. If your item arrives damaged, faulty or incorrect, we cover return shipping or provide a prepaid label, with no restocking fee.</p>"
           }
         },
         "q13": {
           "type": "faq",
           "settings": {
-            "group": "Damaged, faulty & warranty",
-            "question": "Is there a warranty?",
-            "answer": "<p>All products come with a 1-year warranty covering manufacturing defects from the date your order is delivered. If you believe your product has a defect, contact us at <a href=\"mailto:support@heitz.shop\">support@heitz.shop</a> with your order number and clear photos or videos showing the issue.</p>"
+            "group": "Returns & refunds",
+            "question": "Which items can’t be returned?",
+            "answer": "<p>Gift cards, and items that have been used, installed, damaged or altered by the customer, aren’t eligible for return. We don’t offer direct exchanges — return the original item for a refund or store credit and place a new order.</p>"
           }
         },
         "q14": {
           "type": "faq",
           "settings": {
-            "group": "Damaged, faulty & warranty",
-            "question": "What does the warranty not cover?",
-            "answer": "<p>The warranty doesn’t cover damage caused by incorrect installation, misuse, accidental damage, normal wear and tear, modifications, power surges, or repairs carried out by an unauthorised third party.</p>"
-          }
-        },
-        "q15": {
-          "type": "faq",
-          "settings": {
-            "group": "Damaged, faulty & warranty",
-            "question": "I received the wrong product. What happens next?",
-            "answer": "<p>Notify us within 30 days of delivery. We’ll cover return shipping or provide a prepaid return label, there’s no restocking fee, and after inspection you can choose a replacement or a full refund.</p>"
-          }
-        },
-        "q16": {
-          "type": "faq",
-          "settings": {
-            "group": "Delays & missing parcels",
-            "question": "What can cause a delivery delay?",
-            "answer": "<p>Delays can occur due to circumstances outside our control, such as customs processing, courier delays or peak-demand periods. Please make sure your shipping address is entered correctly at checkout — we’re not responsible for delays, losses or failed deliveries caused by incorrect or incomplete addresses.</p>"
-          }
-        },
-        "q17": {
-          "type": "faq",
-          "settings": {
-            "group": "Delays & missing parcels",
-            "question": "My order hasn’t arrived. When should I contact you?",
-            "answer": "<p>If your order hasn’t arrived within 10 business days after the estimated delivery window, please contact us at <a href=\"mailto:support@heitz.shop\">support@heitz.shop</a> and we’ll investigate with the courier.</p>"
-          }
-        },
-        "q18": {
-          "type": "faq",
-          "settings": {
-            "group": "Delays & missing parcels",
-            "question": "What if my parcel is lost?",
-            "answer": "<p>Once the courier confirms a package as lost, you can choose between a replacement or a full refund to your original payment method.</p>"
-          }
-        },
-        "q19": {
-          "type": "faq",
-          "settings": {
-            "group": "Delays & missing parcels",
-            "question": "How can I contact customer support?",
-            "answer": "<p>Email <a href=\"mailto:support@heitz.shop\">support@heitz.shop</a> or call +1 (917) 261-2026, Monday to Friday, 09:00–17:00 (EST). We aim to respond within 12–24 hours.</p>"
+            "group": "Returns & refunds",
+            "question": "Is there a warranty?",
+            "answer": "<p>Yes. Every product includes a 1-year warranty covering manufacturing defects from the date of delivery, alongside your rights under the Australian Consumer Law. It doesn’t cover incorrect installation, misuse, accidental damage or normal wear and tear.</p>"
           }
         }
       },
@@ -222,19 +182,14 @@
         "q11",
         "q12",
         "q13",
-        "q14",
-        "q15",
-        "q16",
-        "q17",
-        "q18",
-        "q19"
+        "q14"
       ],
       "settings": {
         "show_nav": true,
         "first_open": true,
         "show_cta": true,
         "cta_heading": "Still have a question?",
-        "cta_text": "Ask us about sizing, finishes or installation before you choose.",
+        "cta_text": "Ask us about sizing, finishes or installation before you choose. We aim to reply within 12–24 hours.",
         "cta_btn": "Contact us",
         "cta_link": "shopify://pages/contact",
         "bg": "",
