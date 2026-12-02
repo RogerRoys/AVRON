@@ -1,5 +1,5 @@
 {%- assign c = collections[section.settings.collection] -%}
-<section class="xfc" style="--loc-bg:{{ section.settings.badge_bg }};--loc-fg:{{ section.settings.badge_fg }}">
+<section class="xfc">
   <div class="xfc__head" data-xrv="0">
     <div class="xfc__ht">{%- if section.settings.eyebrow != blank -%}<span class="xfc__eb">{{ section.settings.eyebrow }}</span>{%- endif -%}<h2 class="xfc__h">{{ section.settings.heading }}</h2>{%- if section.settings.subheading != blank -%}<span class="xfc__sub">{{ section.settings.subheading }}</span>{%- endif -%}</div>
     {%- if section.settings.button_label != blank -%}<a href="{% if c != blank %}{{ c.url }}{% else %}{{ section.settings.button_link | default: routes.all_products_collection_url }}{% endif %}" class="xfc__btn">{{ section.settings.button_label }} <span aria-hidden="true">→</span></a>{%- endif -%}
@@ -14,9 +14,9 @@
   <div class="xfc__grid" data-xfc-panel="all">
     {%- if c != blank and c.products_count > 0 -%}
       {%- for p in c.products limit: section.settings.limit -%}
-        {%- assign bdg = '' -%}
-        {%- if section.settings.loc_badges -%}{%- for b in fblocks -%}{%- if bdg == '' and b.settings.collection != blank -%}{%- for pc in p.collections -%}{%- if pc.id == b.settings.collection.id -%}{%- assign bdg = b.settings.badge | default: b.settings.label -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endif -%}
-        {% render 'product-card', card_product: p, extra_badge: bdg %}
+        {%- assign bdg = '' -%}{%- assign bbg = '' -%}{%- assign bfg = '' -%}
+        {%- if section.settings.loc_badges -%}{%- for b in fblocks -%}{%- if bdg == '' and b.settings.collection != blank -%}{%- for pc in p.collections -%}{%- if pc.id == b.settings.collection.id -%}{%- assign bdg = b.settings.badge | default: b.settings.label -%}{%- assign bbg = b.settings.badge_bg -%}{%- assign bfg = b.settings.badge_fg -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+        {% render 'product-card', card_product: p, extra_badge: bdg, extra_bg: bbg, extra_fg: bfg %}
       {%- endfor -%}
     {%- else -%}
       {%- assign dt = 4 -%}{%- if section.settings.demo == 'outdoor' -%}{%- assign dt = 5 -%}{%- elsif section.settings.demo == 'kitchen' -%}{%- assign dt = 6 -%}{%- endif -%}
@@ -26,9 +26,9 @@
   {%- for b in fblocks -%}
     {%- assign fcol = b.settings.collection -%}
     <div class="xfc__grid" data-xfc-panel="{{ b.id }}" hidden>
-      {%- assign bdg = '' -%}{%- if section.settings.loc_badges -%}{%- assign bdg = b.settings.badge | default: b.settings.label -%}{%- endif -%}
+      {%- assign bdg = '' -%}{%- if section.settings.loc_badges -%}{%- assign bdg = b.settings.badge | default: b.settings.label -%}{%- endif -%}{%- assign bbg = b.settings.badge_bg -%}{%- assign bfg = b.settings.badge_fg -%}
       {%- if fcol != blank and fcol.products_count > 0 -%}
-        {%- for p in fcol.products limit: section.settings.limit -%}{% render 'product-card', card_product: p, extra_badge: bdg %}{%- endfor -%}
+        {%- for p in fcol.products limit: section.settings.limit -%}{% render 'product-card', card_product: p, extra_badge: bdg, extra_bg: bbg, extra_fg: bfg %}{%- endfor -%}
       {%- else -%}
         <p class="xfc__empty">Choose a collection for “{{ b.settings.label }}” in the theme editor.</p>
       {%- endif -%}
@@ -119,18 +119,6 @@
       "label": "Show filter badge on product cards",
       "default": true,
       "info": "E.g. \"Indoor\" or \"Outdoor · IP44\", taken from the filter the product belongs to."
-    },
-    {
-      "type": "color",
-      "id": "badge_bg",
-      "label": "Badge background",
-      "default": "#FFFFFF"
-    },
-    {
-      "type": "color",
-      "id": "badge_fg",
-      "label": "Badge text",
-      "default": "#1B1D1A"
     }
   ],
   "presets": [
@@ -160,6 +148,18 @@
           "id": "badge",
           "label": "Card badge",
           "info": "Leave blank to use the chip label."
+        },
+        {
+          "type": "color",
+          "id": "badge_bg",
+          "label": "Badge background",
+          "default": "#FFFFFF"
+        },
+        {
+          "type": "color",
+          "id": "badge_fg",
+          "label": "Badge text",
+          "default": "#1B1D1A"
         }
       ]
     }
