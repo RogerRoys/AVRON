@@ -1,4 +1,5 @@
-<section class="page-w sec xrv" style="padding-bottom:{{ section.settings.padding_bottom }}px" data-xrv data-current="{{ product.handle }}" data-limit="{{ section.settings.limit }}">
+<section class="page-w sec xrv xrvm-{{ section.id }}" style="padding-bottom:{{ section.settings.padding_bottom }}px" data-xrv data-current="{{ product.handle }}" data-limit="{{ section.settings.limit }}">
+  <style>@media (max-width:989px){.xrvm-{{ section.id }} .xrv__panel .grid>*:nth-child(n+{{ section.settings.mobile_limit | plus: 1 }}){display:none!important}}</style>
   <div class="xrv__head">
     <div class="xrv__tabs" role="tablist">
       <button type="button" class="xrv__tab is-on" role="tab" aria-selected="true" data-xrv-tab="ym">{{ section.settings.heading }}</button>
@@ -20,6 +21,7 @@
   </div>
   {%- assign bdg = '' -%}{%- assign bbg = '' -%}{%- assign bfg = '' -%}{%- if section.settings.show_badges -%}{%- for b in section.blocks -%}{%- if bdg == '' and b.settings.collection != blank -%}{%- for pc in product.collections -%}{%- if pc.id == b.settings.collection.id -%}{%- assign bdg = b.settings.label -%}{%- assign bbg = b.settings.badge_bg -%}{%- assign bfg = b.settings.badge_fg -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endif -%}
   {%- if bdg == '' -%}{%- for n in (1..4) -%}{%- assign ck = 'cb' | append: n | append: '_collection' -%}{%- assign tk = 'cb' | append: n | append: '_text' -%}{%- if bdg == '' and settings[ck] != blank and settings[tk] != blank -%}{%- for pc in product.collections -%}{%- if pc.id == settings[ck].id -%}{%- assign bk = 'cb' | append: n | append: '_bg' -%}{%- assign fk = 'cb' | append: n | append: '_fg' -%}{%- assign bdg = settings[tk] -%}{%- assign bbg = settings[bk] -%}{%- assign bfg = settings[fk] -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+  {%- if section.settings.view_all_label != blank -%}<a href="{{ section.settings.view_all_link | default: routes.all_products_collection_url }}" class="xrv__mall">{{ section.settings.view_all_label }}</a>{%- endif -%}
   <script type="application/json" data-xrv-me>{"badge":{{ bdg | json }},"bbg":{{ bbg | json }},"bfg":{{ bfg | json }},"handle":{{ product.handle | json }},"title":{{ product.title | json }},"url":{{ product.url | json }},"type":{{ product.type | default: product.collections.first.title | json }},"price":{% if settings.currency_code_enabled %}{{ product.price | money_with_currency | json }}{% else %}{{ product.price | money | json }}{% endif %},"img":{{ product.featured_media | image_url: width: 600 | json }},"img2":{% if product.media[1] %}{{ product.media[1] | image_url: width: 600 | json }}{% else %}""{% endif %}}</script>
   {%- endif -%}
 </section>
@@ -64,6 +66,15 @@
       "max": 8,
       "step": 1,
       "default": 8
+    },
+    {
+      "type": "range",
+      "id": "mobile_limit",
+      "label": "Products on mobile",
+      "min": 2,
+      "max": 8,
+      "step": 2,
+      "default": 4
     },
     {
       "type": "range",
