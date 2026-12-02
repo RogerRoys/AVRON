@@ -696,8 +696,32 @@
         "limit": 8,
         "button_label": "View all pendant lights",
         "button_link": "shopify://collections/pendant-lights",
-        "demo": "kitchen"
-      }
+        "demo": "kitchen",
+        "all_label": "All",
+        "loc_badges": true
+      },
+      "blocks": {
+        "f_in": {
+          "type": "filter",
+          "settings": {
+            "label": "Indoor",
+            "collection": "indoor-pendant-lights",
+            "badge": "Indoor"
+          }
+        },
+        "f_out": {
+          "type": "filter",
+          "settings": {
+            "label": "Outdoor",
+            "collection": "outdoor-pendant-lights",
+            "badge": "Outdoor · IP44"
+          }
+        }
+      },
+      "block_order": [
+        "f_in",
+        "f_out"
+      ]
     }
   },
   "order": [
