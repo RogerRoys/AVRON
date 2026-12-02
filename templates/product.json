@@ -299,6 +299,7 @@
     },
     "outdoor": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "eyebrow": "OUTDOOR LIGHTING",
         "heading": "Light the way home",
