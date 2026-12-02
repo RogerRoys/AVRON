@@ -2465,3 +2465,10 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
 @media (max-width:989px){.xfc__chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 16px;padding:0 16px}.xfc__chips::-webkit-scrollbar{display:none}.xfc__chip{flex:none;font-size:13px;padding:8px 14px}}
 @media (prefers-reduced-motion:reduce){.xfc__grid.is-enter>*{animation:none}}
 
+
+/* Featured collection: mobile shows the "Shop all" button under the grid, not in the header */
+@media (max-width:989px){
+  .xfc .xfc__head .xfc__btn{display:none!important}
+  .xfc .xfc__mbtn{display:flex!important;align-items:center;justify-content:center;margin:20px 0 0;padding:14px 20px;border:1.5px solid #1B1D1A;border-radius:40px;font-weight:600;font-size:14px;color:#1B1D1A;text-decoration:none;transition:background .2s,color .2s}
+  .xfc .xfc__mbtn:hover{background:#1B1D1A;color:#fff}
+}
