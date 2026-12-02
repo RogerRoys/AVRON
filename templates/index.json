@@ -316,66 +316,6 @@
         "button_link": "shopify://pages/lighting-guide"
       }
     },
-    "ugc": {
-      "type": "ugc-gallery",
-      "blocks": {
-        "u1": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-sphere.webp",
-            "link": ""
-          }
-        },
-        "u2": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-entrance.webp",
-            "link": ""
-          }
-        },
-        "u3": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-pendant.webp",
-            "link": ""
-          }
-        },
-        "u4": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-gate.webp",
-            "link": ""
-          }
-        },
-        "u5": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-bathroom.webp",
-            "link": ""
-          }
-        },
-        "u6": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/avron-focused-study.webp",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "u1",
-        "u2",
-        "u3",
-        "u4",
-        "u5",
-        "u6"
-      ],
-      "settings": {
-        "heading": "#AvronAtHome",
-        "text": "Tag us on Instagram to be featured",
-        "overlay": "Shop the look"
-      }
-    },
     "faq": {
       "type": "faq-support",
       "blocks": {
@@ -439,7 +379,75 @@
         "t_title": "",
         "t_text": "",
         "t_btn": "",
-        "t_link": ""
+        "t_link": "",
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "padding_top_m": 40,
+        "padding_bottom_m": 40
+      }
+    },
+    "ugc": {
+      "type": "ugc-gallery",
+      "blocks": {
+        "u1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-sphere.webp",
+            "link": ""
+          }
+        },
+        "u2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-entrance.webp",
+            "link": ""
+          }
+        },
+        "u3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-pendant.webp",
+            "link": ""
+          }
+        },
+        "u4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-gate.webp",
+            "link": ""
+          }
+        },
+        "u5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-bathroom.webp",
+            "link": ""
+          }
+        },
+        "u6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/avron-focused-study.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5",
+        "u6"
+      ],
+      "settings": {
+        "heading": "#AvronAtHome",
+        "text": "Tag us on Instagram to be featured",
+        "overlay": "Shop the look",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 40,
+        "padding_bottom_m": 40
       }
     },
     "cats": {
@@ -740,8 +748,8 @@
     "col_pendant",
     "story",
     "guide",
-    "ugc",
     "faq",
+    "ugc",
     "cats",
     "tabs",
     "col_indoor",
