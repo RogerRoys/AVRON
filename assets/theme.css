@@ -2465,4 +2465,3 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
 @media (max-width:989px){.xfc__chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 16px;padding:0 16px}.xfc__chips::-webkit-scrollbar{display:none}.xfc__chip{flex:none;font-size:13px;padding:8px 14px}}
 @media (prefers-reduced-motion:reduce){.xfc__grid.is-enter>*{animation:none}}
 
-.xfc .badge--loc{background:var(--loc-bg,#fff);color:var(--loc-fg,#1B1D1A)}
