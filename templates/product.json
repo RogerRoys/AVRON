@@ -388,6 +388,43 @@
         "t_link": ""
       }
     },
+    "related": {
+      "type": "related-products",
+      "blocks": {
+        "badge_NEjNR8": {
+          "type": "badge",
+          "settings": {
+            "label": "Indoor",
+            "collection": "indoor-pendant-lights",
+            "badge_bg": "#ffffff",
+            "badge_fg": "#1b1d1a"
+          }
+        },
+        "badge_p8dhE6": {
+          "type": "badge",
+          "settings": {
+            "label": "Ourdoor",
+            "collection": "outdoor-pendant-lights",
+            "badge_bg": "#2F4A3A",
+            "badge_fg": "#FFFFFF"
+          }
+        }
+      },
+      "block_order": [
+        "badge_NEjNR8",
+        "badge_p8dhE6"
+      ],
+      "settings": {
+        "heading": "You may also like",
+        "show_recent": true,
+        "recent_heading": "Recently viewed",
+        "view_all_label": "View all",
+        "view_all_link": "",
+        "limit": 8,
+        "padding_bottom": 96,
+        "show_badges": true
+      }
+    },
     "story": {
       "type": "our-story",
       "blocks": {
@@ -428,43 +465,6 @@
         "btn2_label": "Visit the lighting guide",
         "btn2_link": "shopify://pages/lighting-guide"
       }
-    },
-    "related": {
-      "type": "related-products",
-      "blocks": {
-        "badge_NEjNR8": {
-          "type": "badge",
-          "settings": {
-            "label": "Indoor",
-            "collection": "indoor-pendant-lights",
-            "badge_bg": "#ffffff",
-            "badge_fg": "#1b1d1a"
-          }
-        },
-        "badge_p8dhE6": {
-          "type": "badge",
-          "settings": {
-            "label": "Ourdoor",
-            "collection": "outdoor-pendant-lights",
-            "badge_bg": "#2F4A3A",
-            "badge_fg": "#FFFFFF"
-          }
-        }
-      },
-      "block_order": [
-        "badge_NEjNR8",
-        "badge_p8dhE6"
-      ],
-      "settings": {
-        "heading": "You may also like",
-        "show_recent": true,
-        "recent_heading": "Recently viewed",
-        "view_all_label": "View all",
-        "view_all_link": "",
-        "limit": 8,
-        "padding_bottom": 96,
-        "show_badges": true
-      }
     }
   },
   "order": [
@@ -473,8 +473,8 @@
     "guide",
     "outdoor",
     "reviews",
-    "pfaq",
+    "related",
     "story",
-    "related"
+    "pfaq"
   ]
 }
