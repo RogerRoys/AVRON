@@ -156,7 +156,7 @@
           "type": "filter",
           "settings": {
             "label": "Indoor",
-            "collection": "pendant-lights",
+            "collection": "indoor-pendant-lights",
             "badge": "Indoor",
             "badge_bg": "#ffffff",
             "badge_fg": "#1b1d1a"
@@ -168,8 +168,8 @@
             "label": "Outdoor",
             "collection": "outdoor-pendant-lights",
             "badge": "Outdoor",
-            "badge_bg": "#2F4A3A",
-            "badge_fg": "#FFFFFF"
+            "badge_bg": "#2f4a3a",
+            "badge_fg": "#ffffff"
           }
         }
       },
