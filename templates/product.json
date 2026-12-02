@@ -121,7 +121,7 @@
         "faq_default": {
           "type": "collection_faq",
           "settings": {
-            "collection": "",
+            "collection": "{{ product.metafields.custom.collection.value }}",
             "eyebrow": "Lighting",
             "heading": "Common questions",
             "q1": "",
@@ -365,6 +365,7 @@
         "view_all_label": "View all",
         "view_all_link": "",
         "limit": 8,
+        "mobile_limit": 4,
         "padding_bottom": 96,
         "show_badges": true
       }
