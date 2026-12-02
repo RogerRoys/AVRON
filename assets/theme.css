@@ -2493,3 +2493,15 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
   .xrv .xrv__mall{display:flex;align-items:center;justify-content:center;margin:20px 0 0;padding:14px 20px;border:1.5px solid #1B1D1A;border-radius:40px;font-weight:600;font-size:14px;color:#1B1D1A;text-decoration:none;transition:background .2s,color .2s}
   .xrv .xrv__mall:hover{background:#1B1D1A;color:#fff}
 }
+
+/* About / Contact / FAQ pages: same width as the rest of the theme */
+.xpg{max-width:var(--page-w,1440px)!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box;width:100%}
+@media (min-width:990px){.xpg{padding-left:max(40px, calc((100% - var(--page-w,1440px)) / 2 + 40px))!important;padding-right:max(40px, calc((100% - var(--page-w,1440px)) / 2 + 40px))!important}}
+@media (max-width:989px){.xpg{padding-left:16px!important;padding-right:16px!important}.xpg .xab__card,.xpg .xab__cta{margin-left:0;margin-right:0}}
+
+/* Full-width layout: one side gutter for header, content and footer */
+@media (min-width:990px){
+  body.is-full .page-w,body.is-full .xpg,body.is-full .xfc,body.is-full .xfaq,body.is-full .xwlp,body.is-full .xlg,body.is-full .xfp,body.is-full .xft__top,body.is-full .header__row,body.is-full .nav__list,body.is-full .announce .page-w{max-width:none!important;padding-left:var(--gut,40px)!important;padding-right:var(--gut,40px)!important;margin-left:0!important;margin-right:0!important;width:100%!important;box-sizing:border-box}
+  body.is-full .xst{margin-left:var(--gut,40px)!important;margin-right:var(--gut,40px)!important;max-width:none!important}
+  body.is-full .xft__bar{margin-left:var(--gut,40px)!important;margin-right:var(--gut,40px)!important}
+}
