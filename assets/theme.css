@@ -2504,3 +2504,7 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
 .xpg{max-width:var(--page-w,1440px)!important;margin-left:auto!important;margin-right:auto!important;padding-left:40px!important;padding-right:40px!important;width:auto!important}
 @media (min-width:990px){.xpg{padding-left:max(40px, calc((100% - var(--page-w,1440px)) / 2 + 40px))!important;padding-right:max(40px, calc((100% - var(--page-w,1440px)) / 2 + 40px))!important;max-width:none!important}}
 @media (max-width:989px){.xpg{padding-left:16px!important;padding-right:16px!important}}
+
+/* Links inside FAQ / accordion answers */
+.xfaq__p a,.xpg__body a,.rte a{color:var(--brand,#2F4A3A)!important;text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:600;transition:color .2s,text-decoration-color .2s}
+.xfaq__p a:hover,.xpg__body a:hover,.rte a:hover{color:var(--ink,#1B1D1A)!important}
