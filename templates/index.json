@@ -183,6 +183,7 @@
         "subheading": "Glass, metal and woven pendants for dining tables, kitchen islands, entries and porches.",
         "collection": "pendant-lights",
         "limit": 8,
+        "mobile_limit": 4,
         "button_label": "View all pendant lights",
         "button_link": "shopify://collections/pendant-lights",
         "demo": "kitchen",
@@ -312,8 +313,9 @@
       "settings": {
         "heading_left": "Made from materials that last",
         "heading_right": "Not sure which warmth?",
-        "button_label": "Open the lighting guide",
-        "button_link": "shopify://pages/lighting-guide"
+        "button_label": "",
+        "button_link": "",
+        "mobile_warmth_first": true
       }
     },
     "faq": {
@@ -597,6 +599,7 @@
         "subheading": "Pendants, lamps and chandeliers chosen to bring visual warmth to living spaces.",
         "collection": "living-room-lighting",
         "limit": 8,
+        "mobile_limit": 4,
         "button_label": "Shop all indoor",
         "button_link": "shopify://collections/indoor-lighting",
         "demo": "indoor",
@@ -613,6 +616,7 @@
         "subheading": "Wall, porch and garden lighting for entrances, pathways and facades.",
         "collection": "garden-path-lights",
         "limit": 8,
+        "mobile_limit": 4,
         "button_label": "Shop all outdoor",
         "button_link": "shopify://collections/outdoor-lighting",
         "demo": "outdoor",
@@ -676,6 +680,7 @@
         "subheading": "Pendants and linear lights for islands, counters and dining tables.",
         "collection": "kitchen-lighting",
         "limit": 8,
+        "mobile_limit": 4,
         "button_label": "Shop kitchen lighting",
         "button_link": "shopify://collections/kitchen-lighting",
         "demo": "kitchen",

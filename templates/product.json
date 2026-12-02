@@ -293,8 +293,9 @@
       "settings": {
         "heading_left": "Made from materials that last",
         "heading_right": "Not sure which warmth?",
-        "button_label": "Open the lighting guide",
-        "button_link": ""
+        "button_label": "",
+        "button_link": "",
+        "mobile_warmth_first": true
       }
     },
     "outdoor": {
@@ -306,6 +307,7 @@
         "subheading": "Porch, wall and garden lights rated for the weather.",
         "collection": "outdoor-lighting",
         "limit": 8,
+        "mobile_limit": 4,
         "button_label": "Shop outdoor",
         "button_link": "shopify://collections/outdoor-lighting",
         "demo": "outdoor",
