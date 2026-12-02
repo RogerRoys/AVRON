@@ -157,7 +157,9 @@
           "settings": {
             "label": "Indoor",
             "collection": "pendant-lights",
-            "badge": "Indoor"
+            "badge": "Indoor",
+            "badge_bg": "#ffffff",
+            "badge_fg": "#1b1d1a"
           }
         },
         "f_out": {
@@ -165,7 +167,9 @@
           "settings": {
             "label": "Outdoor",
             "collection": "outdoor-pendant-lights",
-            "badge": "Outdoor · IP44"
+            "badge": "Outdoor",
+            "badge_bg": "#2F4A3A",
+            "badge_fg": "#FFFFFF"
           }
         }
       },
