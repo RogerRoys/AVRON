@@ -237,7 +237,8 @@
       ],
       "settings": {
         "heading": "Shop by category"
-      }
+      },
+      "disabled": true
     },
     "tabs": {
       "type": "product-tabs",
@@ -283,7 +284,8 @@
         "limit": 5,
         "columns": 5,
         "view_all_label": "View all"
-      }
+      },
+      "disabled": true
     },
     "col_indoor": {
       "type": "featured-collection",
@@ -296,7 +298,8 @@
         "button_label": "Shop all indoor",
         "button_link": "shopify://collections/indoor-lighting",
         "demo": "indoor"
-      }
+      },
+      "disabled": true
     },
     "story": {
       "type": "our-story",
@@ -350,7 +353,8 @@
         "button_label": "Shop all outdoor",
         "button_link": "shopify://collections/outdoor-lighting",
         "demo": "outdoor"
-      }
+      },
+      "disabled": true
     },
     "rooms": {
       "type": "room-grid",
@@ -396,7 +400,8 @@
       ],
       "settings": {
         "heading": "Shop by room"
-      }
+      },
+      "disabled": true
     },
     "col_kitchen": {
       "type": "featured-collection",
@@ -409,7 +414,8 @@
         "button_label": "Shop kitchen lighting",
         "button_link": "shopify://collections/kitchen-lighting",
         "demo": "kitchen"
-      }
+      },
+      "disabled": true
     },
     "guide": {
       "type": "materials-guide",
@@ -679,21 +685,35 @@
         "t_btn": "",
         "t_link": ""
       }
+    },
+    "col_pendant": {
+      "type": "featured-collection",
+      "settings": {
+        "eyebrow": "THE COLLECTION",
+        "heading": "Pendant lights",
+        "subheading": "Glass, metal and woven pendants for dining tables, kitchen islands, entries and porches.",
+        "collection": "pendant-lights",
+        "limit": 8,
+        "button_label": "View all pendant lights",
+        "button_link": "shopify://collections/pendant-lights",
+        "demo": "kitchen"
+      }
     }
   },
   "order": [
     "hero",
     "trust",
+    "col_pendant",
+    "story",
+    "guide",
+    "ugc",
+    "faq",
     "cats",
     "tabs",
     "col_indoor",
-    "story",
     "col_outdoor",
     "rooms",
     "col_kitchen",
-    "guide",
-    "reviews",
-    "ugc",
-    "faq"
+    "reviews"
   ]
 }
