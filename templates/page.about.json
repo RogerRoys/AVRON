@@ -176,7 +176,7 @@
           "type": "button",
           "settings": {
             "label": "Explore lighting",
-            "link": "shopify://collections/all",
+            "link": "shopify://collections/pendant-lights",
             "style": "solid"
           }
         },
