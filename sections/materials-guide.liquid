@@ -1,5 +1,5 @@
 <section class="page-w sec">
-  <div class="mg">
+  <div class="mg{% if section.settings.mobile_warmth_first %} mg--wfirst{% endif %}">
     <div class="mg__card mg__card--soft">
       <h2 class="h2">{{ section.settings.heading_left }}</h2>
       <div class="mg__mats">
@@ -59,6 +59,12 @@
       "type": "url",
       "id": "button_link",
       "label": "Button link"
+    },
+    {
+      "type": "checkbox",
+      "id": "mobile_warmth_first",
+      "label": "Mobile: show \"Not sure which warmth?\" first",
+      "default": true
     }
   ],
   "blocks": [

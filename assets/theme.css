@@ -2472,3 +2472,6 @@ html.xmz-lock,html.xmz-lock body{overflow:hidden}
   .xfc .xfc__mbtn{display:flex!important;align-items:center;justify-content:center;margin:20px 0 0;padding:14px 20px;border:1.5px solid #1B1D1A;border-radius:40px;font-weight:600;font-size:14px;color:#1B1D1A;text-decoration:none;transition:background .2s,color .2s}
   .xfc .xfc__mbtn:hover{background:#1B1D1A;color:#fff}
 }
+
+/* Materials & guide: warmth card first on mobile */
+@media (max-width:989px){.mg.mg--wfirst{display:flex!important;flex-direction:column}.mg.mg--wfirst .mg__card--dark{order:-1}}
