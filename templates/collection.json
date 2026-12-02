@@ -12,7 +12,8 @@
     "main": {
       "type": "main-collection",
       "custom_css": [
-        ".small {display: none;}"
+        ".small {display: none;}",
+        ".coll__bar {border-top: 0px;}"
       ],
       "settings": {
         "per_page": 24,
