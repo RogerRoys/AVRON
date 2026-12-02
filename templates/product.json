@@ -431,6 +431,30 @@
     },
     "related": {
       "type": "related-products",
+      "blocks": {
+        "badge_NEjNR8": {
+          "type": "badge",
+          "settings": {
+            "label": "Indoor",
+            "collection": "indoor-pendant-lights",
+            "badge_bg": "#ffffff",
+            "badge_fg": "#1b1d1a"
+          }
+        },
+        "badge_p8dhE6": {
+          "type": "badge",
+          "settings": {
+            "label": "Ourdoor",
+            "collection": "outdoor-pendant-lights",
+            "badge_bg": "#ffffff",
+            "badge_fg": "#2F4A3A"
+          }
+        }
+      },
+      "block_order": [
+        "badge_NEjNR8",
+        "badge_p8dhE6"
+      ],
       "settings": {
         "heading": "You may also like",
         "show_recent": true,
@@ -438,7 +462,8 @@
         "view_all_label": "View all",
         "view_all_link": "",
         "limit": 8,
-        "padding_bottom": 96
+        "padding_bottom": 96,
+        "show_badges": true
       }
     }
   },
