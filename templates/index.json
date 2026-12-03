@@ -366,6 +366,7 @@
         },
         "f6": {
           "type": "faq",
+          "disabled": true,
           "settings": {
             "question": "Is there a warranty?",
             "answer": "<p>Yes. Every product comes with a 1-year warranty covering manufacturing defects from the date your order is delivered.</p>"

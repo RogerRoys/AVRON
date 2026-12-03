@@ -110,6 +110,7 @@
         },
         "w": {
           "type": "collapsible",
+          "disabled": true,
           "settings": {
             "heading": "Warranty",
             "use_description": false,
@@ -444,6 +445,7 @@
         },
         "f5": {
           "type": "faq",
+          "disabled": true,
           "settings": {
             "question": "What does the warranty cover?",
             "answer": "<p>A 1-year warranty covers manufacturing defects from the date of delivery. It doesn’t cover incorrect installation, misuse, accidental damage or normal wear and tear.</p>"
@@ -467,10 +469,10 @@
       ],
       "settings": {
         "heading": "Product FAQ",
-        "w_title": "1-year voluntary warranty",
-        "w_text": "Electrical, wiring and LED faults covered. Repair, replace or refund.",
-        "w_link_label": "Warranty details",
-        "w_link": "shopify://pages/1-year-warranty",
+        "w_title": "",
+        "w_text": "",
+        "w_link_label": "",
+        "w_link": "",
         "t_title": "",
         "t_text": "",
         "t_btn": "",
