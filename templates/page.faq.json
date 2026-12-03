@@ -160,6 +160,7 @@
         },
         "q14": {
           "type": "faq",
+          "disabled": true,
           "settings": {
             "group": "Returns & refunds",
             "question": "Is there a warranty?",
