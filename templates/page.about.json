@@ -21,13 +21,13 @@
         "h": {
           "type": "heading",
           "settings": {
-            "text": "Considered lighting, made clear."
+            "text": "Pendant lighting, made clear."
           }
         },
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>Avron is a curated online destination for lighting and ceiling fans. We exist to make thoughtfully designed lighting easier to understand, choose and live with in Australian homes.</p>"
+            "text": "<p>Avron is an Australian online destination for pendant lighting. We choose each pendant for its form, material and the quality of light it gives, and explain sizing and installation in plain English.</p>"
           }
         }
       },
@@ -50,13 +50,13 @@
         "p0": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>Good lighting shapes how a home feels, yet choosing it can feel technical and overwhelming. We keep our range edited, present every fitting at believable scale, and explain dimensions, installation and suitability in plain English.</p>"
+            "text": "<p>A pendant does more than light a room. It sets the scale over a dining table, frames a kitchen island and welcomes people at the front door. Yet choosing one means getting the size, drop and finish right, and that can feel technical.</p>"
           }
         },
         "p1": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>Our aim is to become a trusted Australian online destination for lighting — one that makes the buying process feel calm and clear, and stands behind every order with dependable support.</p>"
+            "text": "<p>So we keep our range focused on pendants, show every piece at believable scale, and list the dimensions you need to choose with confidence. If you’re unsure, we’re happy to help before you order.</p>"
           }
         }
       },
@@ -66,7 +66,7 @@
       ],
       "settings": {
         "eyebrow": "OUR PURPOSE",
-        "heading": "Lighting that adds architectural character, warmth and atmosphere.",
+        "heading": "The light that shapes a room, chosen with care.",
         "bg": "",
         "pt": 80,
         "pb": 0
@@ -79,21 +79,21 @@
           "type": "value",
           "settings": {
             "title": "Considered design",
-            "text": "An edited collection chosen for form, material, proportion and atmosphere."
+            "text": "Pendants chosen for form, material, proportion and the light they give."
           }
         },
         "p1": {
           "type": "value",
           "settings": {
             "title": "Clarity in choice",
-            "text": "Useful specifications and guidance, without unnecessary complexity."
+            "text": "Shade size, drop length and fitting type, listed clearly on every product."
           }
         },
         "p2": {
           "type": "value",
           "settings": {
             "title": "Made for context",
-            "text": "Lighting presented in relevant Australian living environments."
+            "text": "Pendants shown over real tables, islands and entries in Australian homes."
           }
         },
         "p3": {
@@ -124,31 +124,31 @@
         "d0": {
           "type": "point",
           "settings": {
-            "text": "A focused and coherent selection rather than an overwhelming catalogue."
+            "text": "A focused range of indoor and outdoor pendants, rather than an overwhelming catalogue."
           }
         },
         "d1": {
           "type": "point",
           "settings": {
-            "text": "Elevated visual presentation supported by clear, practical product information."
+            "text": "Clear dimensions on every product: shade diameter, height and adjustable drop."
           }
         },
         "d2": {
           "type": "point",
           "settings": {
-            "text": "Lighting shown at believable scale in contemporary Australian interiors and exteriors."
+            "text": "Simple guidance on hanging height, spacing and sizing for tables and islands."
           }
         },
         "d3": {
           "type": "point",
           "settings": {
-            "text": "Straightforward guidance about dimensions, installation, suitability and product use."
+            "text": "IP ratings shown on outdoor pendants, so you know where each one can go."
           }
         },
         "d4": {
           "type": "point",
           "settings": {
-            "text": "Dependable communication before purchase, during fulfilment and after delivery."
+            "text": "Dependable communication before purchase, during delivery and after it arrives."
           }
         }
       },
@@ -163,7 +163,7 @@
         "image": "shopify://shop_images/avron-our-story-materials.webp",
         "flip": false,
         "eyebrow": "WHAT MAKES AVRON DIFFERENT",
-        "heading": "An edited range, with confidence at every stage.",
+        "heading": "Fewer pendants, chosen well.",
         "bg": "",
         "pt": 80,
         "pb": 0
@@ -175,7 +175,7 @@
         "b1": {
           "type": "button",
           "settings": {
-            "label": "Explore lighting",
+            "label": "Shop pendant lights",
             "link": "shopify://collections/pendant-lights",
             "style": "solid"
           }
@@ -194,8 +194,8 @@
         "b2"
       ],
       "settings": {
-        "heading": "Find the right fitting for your space.",
-        "text": "Explore the collection, or ask us before you choose.",
+        "heading": "Find the right pendant for your space.",
+        "text": "Browse the collection, or ask us about sizing before you choose.",
         "bg": "",
         "pt": 80,
         "pb": 80
