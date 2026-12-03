@@ -30,6 +30,7 @@
         },
         "m3": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "1-year voluntary warranty, alongside your ACL rights",
             "link": ""
