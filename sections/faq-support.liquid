@@ -1,23 +1,61 @@
-<section class="xfaq xfaqp-{{ section.id }}">
+{%- assign sid = 'xfc-' | append: section.id -%}
+<section class="xfc {{ sid }} page-w">
 <style>
-  .xfaqp-{{ section.id }}{padding-top:{{ section.settings.padding_top }}px!important;padding-bottom:{{ section.settings.padding_bottom }}px!important}
-  @media (max-width:989px){.xfaqp-{{ section.id }}{padding-top:{{ section.settings.padding_top_m }}px!important;padding-bottom:{{ section.settings.padding_bottom_m }}px!important}}
+  .{{ sid }}{padding-top:{{ section.settings.padding_top }}px;padding-bottom:{{ section.settings.padding_bottom }}px}
+  .{{ sid }} .xfc__card{max-width:{{ section.settings.card_width }}px;margin:0 auto;background:{{ section.settings.card_bg }};border-radius:16px;overflow:hidden}
+  .{{ sid }} .xfc__body{padding:56px 64px 40px;display:flex;flex-direction:column;align-items:center;gap:28px}
+  .{{ sid }} .xfc__head{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+  .{{ sid }} .xfc__eb{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--brand,#2F4A3A);text-transform:uppercase}
+  .{{ sid }} .xfc__h{margin:0;font-weight:700;font-size:36px;line-height:1.1;letter-spacing:-.02em;color:var(--ink,#1B1D1A)}
+  .{{ sid }} .xfc__sub{font-size:16px;line-height:1.55;color:var(--muted,#5C615B);max-width:520px}
+  .{{ sid }} .xfc__list{width:100%;border-top:1px solid #E4E0D8;text-align:left}
+  .{{ sid }} .xfaq__i{border-bottom:1px solid #E4E0D8}
+  .{{ sid }} .xfaq__q{font-size:16px}
+  .{{ sid }} .xfaq__ic{background:#fff}
+  .{{ sid }} .xfaq__i.is-open .xfaq__ic{background:var(--ink,#1B1D1A);color:#fff}
+  .{{ sid }} .xfaq__p{font-size:15px}
+  .{{ sid }} .xfc__strip{background:{{ section.settings.strip_bg }};color:#fff;padding:22px 64px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+  .{{ sid }} .xfc__st{display:flex;flex-direction:column;gap:2px}
+  .{{ sid }} .xfc__st b{font-size:16px}
+  .{{ sid }} .xfc__st span{font-size:14px;opacity:.8}
+  .{{ sid }} .xfc__btn{flex:none;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:var(--ink,#1B1D1A)!important;border-radius:40px;padding:12px 20px;font-weight:600;font-size:14px;text-decoration:none;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+  .{{ sid }} .xfc__btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+  @media (max-width:989px){
+    .{{ sid }}{padding-top:{{ section.settings.padding_top_m }}px;padding-bottom:{{ section.settings.padding_bottom_m }}px;padding-left:12px!important;padding-right:12px!important}
+    .{{ sid }} .xfc__card{border-radius:14px}
+    .{{ sid }} .xfc__body{padding:28px 16px 20px;gap:18px}
+    .{{ sid }} .xfc__eb{font-size:11px}
+    .{{ sid }} .xfc__h{font-size:26px}
+    .{{ sid }} .xfc__sub{font-size:14px}
+    .{{ sid }} .xfaq__q{font-size:15px}
+    .{{ sid }} .xfaq__p{font-size:14px}
+    .{{ sid }} .xfc__strip{flex-direction:column;align-items:stretch;padding:18px 16px;gap:10px}
+    .{{ sid }} .xfc__st b{font-size:15px}
+    .{{ sid }} .xfc__st span{font-size:13px}
+    .{{ sid }} .xfc__btn{padding:12px}
+  }
 </style>
-  <div class="xfaq__col" data-xrv="0">
-    <h2 class="xfaq__h">{{ section.settings.heading }}</h2>
-    {%- for block in section.blocks -%}
-      <div class="xfaq__i{% if forloop.first %} is-open{% endif %}" data-xfaq {{ block.shopify_attributes }}>
-        <button type="button" class="xfaq__q" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}"><span>{{ block.settings.question }}</span><span class="xfaq__ic" aria-hidden="true">+</span></button>
-        <div class="xfaq__a"><div><div class="xfaq__p">{{ block.settings.answer }}</div></div></div>
+  <div class="xfc__card" data-xrv="0">
+    <div class="xfc__body">
+      <div class="xfc__head">
+        {%- if section.settings.eyebrow != blank -%}<span class="xfc__eb">{{ section.settings.eyebrow }}</span>{%- endif -%}
+        {%- if section.settings.heading != blank -%}<h2 class="xfc__h">{{ section.settings.heading }}</h2>{%- endif -%}
+        {%- if section.settings.subheading != blank -%}<span class="xfc__sub">{{ section.settings.subheading }}</span>{%- endif -%}
       </div>
-    {%- endfor -%}
-  </div>
-  <div class="xfaq__side">
-    {%- if section.settings.w_title != blank -%}
-      <div class="xfaq__card" data-xrv="80"><b>{{ section.settings.w_title }}</b><span>{{ section.settings.w_text }}</span>{%- if section.settings.w_link_label != blank -%}<a href="{{ section.settings.w_link | default: '#' }}" class="xfaq__lnk">{{ section.settings.w_link_label }}</a>{%- endif -%}</div>
-    {%- endif -%}
-    {%- if section.settings.t_title != blank -%}
-      <div class="xfaq__card xfaq__card--brand" data-xrv="160"><b>{{ section.settings.t_title }}</b><span>{{ section.settings.t_text }}</span>{%- if section.settings.t_btn != blank -%}<a href="{{ section.settings.t_link | default: '#' }}" class="xfaq__btn">{{ section.settings.t_btn }}</a>{%- endif -%}</div>
+      <div class="xfc__list">
+        {%- for block in section.blocks -%}
+          <div class="xfaq__i{% if forloop.first and section.settings.open_first %} is-open{% endif %}" data-xfaq {{ block.shopify_attributes }}>
+            <button type="button" class="xfaq__q" aria-expanded="{% if forloop.first and section.settings.open_first %}true{% else %}false{% endif %}"><span>{{ block.settings.question }}</span><span class="xfaq__ic" aria-hidden="true">+</span></button>
+            <div class="xfaq__a"><div><div class="xfaq__p">{{ block.settings.answer }}</div></div></div>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+    {%- if section.settings.show_strip -%}
+    <div class="xfc__strip">
+      <div class="xfc__st">{%- if section.settings.strip_title != blank -%}<b>{{ section.settings.strip_title }}</b>{%- endif -%}{%- if section.settings.strip_text != blank -%}<span>{{ section.settings.strip_text }}</span>{%- endif -%}</div>
+      {%- if section.settings.button_label != blank -%}<a href="{{ section.settings.button_link | default: routes.root_url }}" class="xfc__btn">{{ section.settings.button_label }}</a>{%- endif -%}
+    </div>
     {%- endif -%}
   </div>
 </section>
@@ -25,146 +63,37 @@
 {
   "name": "FAQ & support",
   "settings": [
-    {
-      "type": "text",
-      "id": "heading",
-      "label": "Heading",
-      "default": "FAQ"
-    },
-    {
-      "type": "header",
-      "content": "Warranty card"
-    },
-    {
-      "type": "text",
-      "id": "w_title",
-      "label": "Title",
-      "default": "1-year voluntary warranty"
-    },
-    {
-      "type": "textarea",
-      "id": "w_text",
-      "label": "Text",
-      "default": "Electrical, wiring and LED faults covered. Repair, replace or refund."
-    },
-    {
-      "type": "text",
-      "id": "w_link_label",
-      "label": "Link label",
-      "default": "Warranty details"
-    },
-    {
-      "type": "url",
-      "id": "w_link",
-      "label": "Link"
-    },
-    {
-      "type": "header",
-      "content": "Trade card"
-    },
-    {
-      "type": "text",
-      "id": "t_title",
-      "label": "Title",
-      "default": "Avron Trade"
-    },
-    {
-      "type": "textarea",
-      "id": "t_text",
-      "label": "Text",
-      "default": "Project pricing for designers, builders and stylists."
-    },
-    {
-      "type": "text",
-      "id": "t_btn",
-      "label": "Button label",
-      "default": "Apply now"
-    },
-    {
-      "type": "url",
-      "id": "t_link",
-      "label": "Link"
-    },
-    {
-      "type": "header",
-      "content": "Section padding"
-    },
-    {
-      "type": "range",
-      "id": "padding_top",
-      "label": "Top padding (desktop)",
-      "min": 0,
-      "max": 160,
-      "step": 4,
-      "unit": "px",
-      "default": 64
-    },
-    {
-      "type": "range",
-      "id": "padding_bottom",
-      "label": "Bottom padding (desktop)",
-      "min": 0,
-      "max": 160,
-      "step": 4,
-      "unit": "px",
-      "default": 64
-    },
-    {
-      "type": "range",
-      "id": "padding_top_m",
-      "label": "Top padding (mobile)",
-      "min": 0,
-      "max": 120,
-      "step": 4,
-      "unit": "px",
-      "default": 40
-    },
-    {
-      "type": "range",
-      "id": "padding_bottom_m",
-      "label": "Bottom padding (mobile)",
-      "min": 0,
-      "max": 120,
-      "step": 4,
-      "unit": "px",
-      "default": 40
-    }
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "QUESTIONS" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Before you buy" },
+    { "type": "text", "id": "subheading", "label": "Subheading", "default": "Shipping, returns and choosing the right pendant, in plain terms." },
+    { "type": "checkbox", "id": "open_first", "label": "Open the first question", "default": true },
+    { "type": "range", "id": "card_width", "label": "Card width", "min": 640, "max": 1200, "step": 20, "unit": "px", "default": 880 },
+    { "type": "color", "id": "card_bg", "label": "Card background", "default": "#F5F3EF" },
+    { "type": "header", "content": "Help strip" },
+    { "type": "checkbox", "id": "show_strip", "label": "Show help strip", "default": true },
+    { "type": "color", "id": "strip_bg", "label": "Strip background", "default": "#1B1D1A" },
+    { "type": "text", "id": "strip_title", "label": "Title", "default": "Still unsure?" },
+    { "type": "text", "id": "strip_text", "label": "Text", "default": "Send us your room size and we'll help you choose." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Contact us" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "header", "content": "Section padding" },
+    { "type": "range", "id": "padding_top", "label": "Top padding (desktop)", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 64 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding (desktop)", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 64 },
+    { "type": "range", "id": "padding_top_m", "label": "Top padding (mobile)", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 40 },
+    { "type": "range", "id": "padding_bottom_m", "label": "Bottom padding (mobile)", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 40 }
   ],
   "blocks": [
     {
       "type": "faq",
       "name": "Question",
       "settings": [
-        {
-          "type": "text",
-          "id": "question",
-          "label": "Question",
-          "default": "How long does shipping take?"
-        },
-        {
-          "type": "richtext",
-          "id": "answer",
-          "label": "Answer",
-          "default": "<p>Tracked delivery to US, UK, AU and EU.</p>"
-        }
+        { "type": "text", "id": "question", "label": "Question", "default": "Where do you ship to?" },
+        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>We currently ship to customers in Australia only. Shipping is free and tracked on every order.</p>" }
       ]
     }
   ],
   "presets": [
-    {
-      "name": "FAQ & support",
-      "blocks": [
-        {
-          "type": "faq"
-        },
-        {
-          "type": "faq"
-        },
-        {
-          "type": "faq"
-        }
-      ]
-    }
+    { "name": "FAQ & support", "blocks": [ { "type": "faq" }, { "type": "faq" }, { "type": "faq" } ] }
   ]
 }
 {% endschema %}
