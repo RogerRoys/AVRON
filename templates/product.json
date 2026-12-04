@@ -300,8 +300,7 @@
         "padding_top": 64,
         "padding_bottom": 0,
         "padding_top_m": 40,
-        "padding_bottom_m": 0,
-        "material_image": "shopify://shop_images/avron-materials-night.webp"
+        "padding_bottom_m": 0
       }
     },
     "outdoor": {
