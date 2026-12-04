@@ -456,42 +456,42 @@
         "u1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/avron-focused-sphere.webp",
+            "image": "shopify://shop_images/avron-at-home-01-aluminaglow.webp",
             "link": ""
           }
         },
         "u2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/avron-focused-entrance.webp",
+            "image": "shopify://shop_images/avron-at-home-02-lumenaura.webp",
             "link": ""
           }
         },
         "u3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/avron-focused-pendant.webp",
+            "image": "shopify://shop_images/avron-at-home-03-luminara-glass.webp",
             "link": ""
           }
         },
         "u4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/avron-focused-gate.webp",
+            "image": "shopify://shop_images/avron-at-home-04-luminara-wave.webp",
             "link": ""
           }
         },
         "u5": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/avron-focused-bathroom.webp",
+            "image": "shopify://shop_images/avron-at-home-05-rattanglow-round.webp",
             "link": ""
           }
         },
         "u6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/avron-focused-study.webp",
+            "image": "shopify://shop_images/avron-at-home-06-rattanglow-poolside.webp",
             "link": ""
           }
         }
