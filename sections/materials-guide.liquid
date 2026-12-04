@@ -6,6 +6,11 @@
   <div class="mg{% if section.settings.mobile_warmth_first %} mg--wfirst{% endif %}">
     <div class="mg__card mg__card--soft">
       <h2 class="h2">{{ section.settings.heading_left }}</h2>
+      {% if section.settings.material_image != blank %}
+        <div style="margin:24px 0;overflow:hidden;border-radius:12px">
+          {{ section.settings.material_image | image_url: width: 2000 | image_tag: widths: '400,600,900,1200,1600,2000', sizes: '(min-width: 990px) 45vw, 100vw', loading: 'lazy', style: 'display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover' }}
+        </div>
+      {% endif %}
       <div class="mg__mats">
         {%- for block in section.blocks -%}{%- if block.type == 'material' -%}
           <div class="mg__mat" {{ block.shopify_attributes }}><span class="mg__sw" style="background:{{ block.settings.swatch }}"></span><span><b>{{ block.settings.name }}</b><em>{{ block.settings.text }}</em></span></div>
@@ -35,6 +40,7 @@
 {
   "name": "Materials & guide",
   "settings": [
+    {"type":"image_picker","id":"material_image","label":"Materials detail image"},
     {
       "type": "text",
       "id": "heading_left",
